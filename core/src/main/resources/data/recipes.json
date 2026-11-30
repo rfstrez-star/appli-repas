@@ -1,0 +1,640 @@
+[
+  {
+    "id": "soupe_poireaux_pdt", "name": "Soupe poireaux-pommes de terre", "category": "SOUPE",
+    "prepMinutes": 15, "cookMinutes": 30,
+    "ingredients": [
+      {"id": "poireau", "qty": 0.6}, {"id": "pomme_de_terre", "qty": 0.6}, {"id": "oignon", "qty": 0.1},
+      {"id": "beurre", "qty": 0.02}, {"id": "creme", "qty": 0.1}, {"id": "bouillon", "qty": 1}
+    ],
+    "steps": [
+      "Émincer l'oignon et les poireaux, les faire suer 5 minutes dans le beurre.",
+      "Ajouter les pommes de terre en dés, couvrir d'1,5 L d'eau avec le cube de bouillon.",
+      "Cuire 25 minutes à feu moyen.",
+      "Mixer, ajouter la crème, saler et poivrer."
+    ]
+  },
+  {
+    "id": "veloute_courge", "name": "Velouté de potimarron", "category": "SOUPE",
+    "prepMinutes": 15, "cookMinutes": 30,
+    "ingredients": [
+      {"id": "courge", "qty": 1.2}, {"id": "oignon", "qty": 0.1}, {"id": "pomme_de_terre", "qty": 0.2},
+      {"id": "creme", "qty": 0.1}, {"id": "bouillon", "qty": 1}, {"id": "muscade", "qty": 0.1}
+    ],
+    "steps": [
+      "Laver le potimarron (inutile de l'éplucher), le couper en morceaux en retirant les graines.",
+      "Faire revenir l'oignon, ajouter la courge, la pomme de terre et 1 L d'eau avec le bouillon.",
+      "Cuire 25 minutes, mixer avec la crème et une pointe de muscade."
+    ]
+  },
+  {
+    "id": "soupe_carottes", "name": "Velouté de carottes au cumin", "category": "SOUPE",
+    "prepMinutes": 15, "cookMinutes": 25,
+    "ingredients": [
+      {"id": "carotte", "qty": 0.8}, {"id": "oignon", "qty": 0.1}, {"id": "pomme_de_terre", "qty": 0.2},
+      {"id": "creme", "qty": 0.05}, {"id": "bouillon", "qty": 1}
+    ],
+    "steps": [
+      "Éplucher et couper les carottes et la pomme de terre en rondelles.",
+      "Faire revenir l'oignon, ajouter les légumes, 1 L d'eau, le bouillon et une cuillère de cumin.",
+      "Cuire 25 minutes puis mixer avec la crème."
+    ]
+  },
+  {
+    "id": "soupe_oignon", "name": "Soupe à l'oignon gratinée", "category": "SOUPE", "region": "Paris",
+    "prepMinutes": 15, "cookMinutes": 45, "months": [1, 2, 3, 10, 11, 12],
+    "ingredients": [
+      {"id": "oignon", "qty": 0.8}, {"id": "beurre", "qty": 0.04}, {"id": "farine", "qty": 0.02},
+      {"id": "vin_blanc", "qty": 0.1}, {"id": "bouillon", "qty": 2}, {"id": "pain", "qty": 1}, {"id": "gruyere", "qty": 0.15}
+    ],
+    "steps": [
+      "Émincer finement les oignons et les faire dorer 20 minutes dans le beurre à feu doux.",
+      "Saupoudrer de farine, mouiller avec le vin blanc puis 1,5 L de bouillon. Cuire 20 minutes.",
+      "Verser dans des bols, couvrir de tranches de pain et de fromage, gratiner 5 minutes sous le gril."
+    ]
+  },
+  {
+    "id": "soupe_pistou", "name": "Soupe au pistou", "category": "SOUPE", "region": "Provence",
+    "prepMinutes": 25, "cookMinutes": 40,
+    "ingredients": [
+      {"id": "courgette", "qty": 0.4}, {"id": "haricot_vert", "qty": 0.25}, {"id": "pomme_de_terre", "qty": 0.3},
+      {"id": "carotte", "qty": 0.2}, {"id": "tomate", "qty": 0.3}, {"id": "pates", "qty": 0.1},
+      {"id": "basilic", "qty": 1}, {"id": "ail", "qty": 0.3}, {"id": "huile_olive", "qty": 0.05}, {"id": "gruyere", "qty": 0.05}
+    ],
+    "steps": [
+      "Couper tous les légumes en petits dés, les cuire 30 minutes dans 2 L d'eau salée.",
+      "Ajouter les pâtes et cuire 10 minutes de plus.",
+      "Piler le basilic avec l'ail et l'huile d'olive, l'ajouter hors du feu avec le fromage."
+    ]
+  },
+  {
+    "id": "gratin_dauphinois", "name": "Gratin dauphinois et salade", "category": "PLAT", "region": "Dauphiné",
+    "prepMinutes": 20, "cookMinutes": 75,
+    "ingredients": [
+      {"id": "pomme_de_terre", "qty": 1.2}, {"id": "lait", "qty": 0.5}, {"id": "creme", "qty": 0.25},
+      {"id": "ail", "qty": 0.2}, {"id": "beurre", "qty": 0.01}, {"id": "muscade", "qty": 0.1}, {"id": "frisee", "qty": 1}
+    ],
+    "steps": [
+      "Éplucher les pommes de terre et les couper en fines rondelles, sans les laver.",
+      "Les cuire 10 minutes dans le lait avec l'ail écrasé, sel, poivre et muscade.",
+      "Verser dans un plat beurré, napper de crème et cuire 1 heure à 160 °C.",
+      "Servir avec la salade vinaigrette. Le vrai dauphinois ne contient pas de fromage."
+    ]
+  },
+  {
+    "id": "hachis_parmentier", "name": "Hachis Parmentier", "category": "PLAT",
+    "prepMinutes": 25, "cookMinutes": 30,
+    "ingredients": [
+      {"id": "boeuf_hache", "qty": 0.5}, {"id": "pomme_de_terre", "qty": 1.0}, {"id": "oignon", "qty": 0.15},
+      {"id": "lait", "qty": 0.2}, {"id": "beurre", "qty": 0.04}, {"id": "gruyere", "qty": 0.08}
+    ],
+    "steps": [
+      "Cuire les pommes de terre à l'eau et les écraser en purée avec le lait et le beurre.",
+      "Faire revenir l'oignon puis la viande hachée, saler, poivrer.",
+      "Dans un plat, étaler la viande, couvrir de purée et de fromage.",
+      "Gratiner 20 minutes à 200 °C."
+    ]
+  },
+  {
+    "id": "endives_jambon", "name": "Endives au jambon", "category": "PLAT", "region": "Nord",
+    "prepMinutes": 20, "cookMinutes": 45,
+    "ingredients": [
+      {"id": "endive", "qty": 0.8}, {"id": "jambon", "qty": 0.32}, {"id": "lait", "qty": 0.5},
+      {"id": "farine", "qty": 0.04}, {"id": "beurre", "qty": 0.04}, {"id": "gruyere", "qty": 0.1}, {"id": "muscade", "qty": 0.1}
+    ],
+    "steps": [
+      "Cuire les endives 20 minutes à la vapeur ou à la poêle, bien les égoutter.",
+      "Préparer une béchamel : beurre fondu, farine, puis lait en fouettant jusqu'à épaississement.",
+      "Rouler chaque endive dans une tranche de jambon, napper de béchamel et de fromage.",
+      "Gratiner 25 minutes à 200 °C."
+    ]
+  },
+  {
+    "id": "pot_au_feu", "name": "Pot-au-feu", "category": "PLAT",
+    "prepMinutes": 30, "cookMinutes": 180,
+    "ingredients": [
+      {"id": "boeuf_braiser", "qty": 1.0}, {"id": "poireau", "qty": 0.4}, {"id": "carotte", "qty": 0.5},
+      {"id": "navet", "qty": 0.4}, {"id": "celeri_rave", "qty": 0.5}, {"id": "pomme_de_terre", "qty": 0.6},
+      {"id": "oignon", "qty": 0.1}, {"id": "bouquet_garni", "qty": 1}
+    ],
+    "steps": [
+      "Mettre la viande dans l'eau froide, porter à frémissement et écumer.",
+      "Ajouter l'oignon, le bouquet garni, sel et poivre. Cuire 2 heures à petit feu.",
+      "Ajouter carottes, navets, poireaux et céleri, cuire 45 minutes.",
+      "Cuire les pommes de terre à part dans un peu de bouillon. Servir avec moutarde et gros sel."
+    ]
+  },
+  {
+    "id": "boeuf_bourguignon", "name": "Bœuf bourguignon", "category": "PLAT", "region": "Bourgogne",
+    "prepMinutes": 30, "cookMinutes": 180, "months": [1, 2, 3, 10, 11, 12],
+    "ingredients": [
+      {"id": "boeuf_braiser", "qty": 1.0}, {"id": "vin_rouge", "qty": 0.75}, {"id": "carotte", "qty": 0.3},
+      {"id": "oignon", "qty": 0.15}, {"id": "lardons", "qty": 0.15}, {"id": "champignon", "qty": 0.25},
+      {"id": "farine", "qty": 0.02}, {"id": "bouquet_garni", "qty": 1}, {"id": "pates", "qty": 0.4}
+    ],
+    "steps": [
+      "Faire dorer la viande en cubes dans une cocotte, réserver. Faire revenir lardons et oignons.",
+      "Remettre la viande, saupoudrer de farine, mouiller avec le vin et un verre d'eau.",
+      "Ajouter carottes et bouquet garni, mijoter 2 h 30 à couvert.",
+      "Ajouter les champignons 30 minutes avant la fin. Servir avec des pâtes."
+    ]
+  },
+  {
+    "id": "blanquette_dinde", "name": "Blanquette de dinde", "category": "PLAT",
+    "prepMinutes": 20, "cookMinutes": 60,
+    "ingredients": [
+      {"id": "dinde", "qty": 0.8}, {"id": "carotte", "qty": 0.3}, {"id": "champignon", "qty": 0.25},
+      {"id": "oignon", "qty": 0.1}, {"id": "creme", "qty": 0.2}, {"id": "farine", "qty": 0.03},
+      {"id": "beurre", "qty": 0.03}, {"id": "citron", "qty": 1}, {"id": "bouillon", "qty": 1}, {"id": "riz", "qty": 0.3}
+    ],
+    "steps": [
+      "Couvrir la dinde en morceaux d'eau avec le bouillon, l'oignon et les carottes. Cuire 45 minutes.",
+      "Faire un roux avec le beurre et la farine, ajouter 50 cl de bouillon de cuisson.",
+      "Ajouter les champignons, la crème et le jus de citron, remettre la viande 10 minutes.",
+      "Servir avec le riz."
+    ]
+  },
+  {
+    "id": "lentilles_saucisses", "name": "Lentilles aux saucisses", "category": "PLAT",
+    "prepMinutes": 15, "cookMinutes": 45,
+    "ingredients": [
+      {"id": "lentilles", "qty": 0.4}, {"id": "saucisse_toulouse", "qty": 0.5}, {"id": "carotte", "qty": 0.25},
+      {"id": "oignon", "qty": 0.1}, {"id": "lardons", "qty": 0.1}, {"id": "bouquet_garni", "qty": 1}
+    ],
+    "steps": [
+      "Faire revenir l'oignon et les lardons, ajouter les carottes en rondelles.",
+      "Ajouter les lentilles rincées, le bouquet garni et couvrir de 3 fois leur volume d'eau.",
+      "Cuire 30 minutes, ajouter les saucisses piquées et poursuivre 15 minutes. Saler en fin de cuisson."
+    ]
+  },
+  {
+    "id": "potee_chou", "name": "Potée au chou", "category": "PLAT", "region": "Auvergne",
+    "prepMinutes": 25, "cookMinutes": 120,
+    "ingredients": [
+      {"id": "chou_vert", "qty": 1}, {"id": "saucisse_fumee", "qty": 0.5}, {"id": "lardons", "qty": 0.15},
+      {"id": "carotte", "qty": 0.4}, {"id": "navet", "qty": 0.3}, {"id": "pomme_de_terre", "qty": 0.8},
+      {"id": "oignon", "qty": 0.1}, {"id": "bouquet_garni", "qty": 1}
+    ],
+    "steps": [
+      "Blanchir le chou coupé en quartiers 10 minutes dans l'eau bouillante.",
+      "Dans une grande cocotte, mettre lardons, saucisses, carottes, navets, oignon, bouquet garni et chou. Couvrir d'eau.",
+      "Mijoter 1 h 30, ajouter les pommes de terre et cuire 30 minutes de plus."
+    ]
+  },
+  {
+    "id": "gratin_chou_fleur", "name": "Gratin de chou-fleur", "category": "PLAT",
+    "prepMinutes": 15, "cookMinutes": 40,
+    "ingredients": [
+      {"id": "chou_fleur", "qty": 1}, {"id": "lait", "qty": 0.5}, {"id": "farine", "qty": 0.04},
+      {"id": "beurre", "qty": 0.04}, {"id": "gruyere", "qty": 0.1}, {"id": "jambon", "qty": 0.16}, {"id": "muscade", "qty": 0.1}
+    ],
+    "steps": [
+      "Cuire les bouquets de chou-fleur 10 minutes à l'eau salée, égoutter.",
+      "Préparer une béchamel avec le beurre, la farine et le lait, assaisonner de muscade.",
+      "Mélanger chou-fleur et jambon en dés dans un plat, napper de béchamel et de fromage.",
+      "Gratiner 25 minutes à 200 °C."
+    ]
+  },
+  {
+    "id": "tartiflette", "name": "Tartiflette", "category": "PLAT", "region": "Savoie",
+    "prepMinutes": 20, "cookMinutes": 45, "months": [1, 2, 3, 11, 12],
+    "ingredients": [
+      {"id": "pomme_de_terre", "qty": 1.0}, {"id": "reblochon", "qty": 1}, {"id": "lardons", "qty": 0.2},
+      {"id": "oignon", "qty": 0.15}, {"id": "creme", "qty": 0.1}, {"id": "vin_blanc", "qty": 0.05}, {"id": "mache", "qty": 0.15}
+    ],
+    "steps": [
+      "Cuire les pommes de terre à l'eau, les éplucher et les couper en rondelles.",
+      "Faire revenir oignons et lardons, déglacer au vin blanc.",
+      "Mélanger dans un plat avec les pommes de terre et la crème, poser le reblochon coupé en deux dans l'épaisseur.",
+      "Cuire 25 minutes à 200 °C. Servir avec la mâche."
+    ]
+  },
+  {
+    "id": "ravioles_gratinees", "name": "Ravioles du Dauphiné gratinées", "category": "PLAT", "region": "Royans",
+    "prepMinutes": 10, "cookMinutes": 20,
+    "ingredients": [
+      {"id": "ravioles", "qty": 0.48}, {"id": "creme", "qty": 0.2}, {"id": "gruyere", "qty": 0.08},
+      {"id": "champignon", "qty": 0.25}, {"id": "persil", "qty": 0.5}, {"id": "laitue", "qty": 1}
+    ],
+    "steps": [
+      "Faire sauter les champignons émincés avec un peu de persil.",
+      "Disposer les plaques de ravioles dans un plat, couvrir de champignons, de crème et de fromage.",
+      "Gratiner 15 minutes à 200 °C. Servir avec une salade verte."
+    ]
+  },
+  {
+    "id": "salade_saint_marcellin", "name": "Salade au Saint-Marcellin chaud et aux noix", "category": "PLAT", "region": "Dauphiné",
+    "prepMinutes": 15, "cookMinutes": 10,
+    "ingredients": [
+      {"id": "saint_marcellin", "qty": 2}, {"id": "mache", "qty": 0.2}, {"id": "noix", "qty": 0.06},
+      {"id": "pain", "qty": 1}, {"id": "lardons", "qty": 0.15}, {"id": "pomme", "qty": 0.3},
+      {"id": "huile", "qty": 0.04}, {"id": "vinaigre", "qty": 0.02}, {"id": "moutarde", "qty": 0.01}
+    ],
+    "steps": [
+      "Couper chaque Saint-Marcellin en deux et les poser sur des tranches de pain.",
+      "Passer 8 minutes au four à 200 °C. Faire dorer les lardons.",
+      "Dresser la mâche avec les pommes en lamelles, les noix et les lardons, arroser de vinaigrette.",
+      "Poser les toasts chauds sur la salade."
+    ]
+  },
+  {
+    "id": "gateau_noix", "name": "Gâteau aux noix de Grenoble", "category": "DESSERT", "region": "Dauphiné",
+    "prepMinutes": 20, "cookMinutes": 35,
+    "ingredients": [
+      {"id": "noix", "qty": 0.15}, {"id": "oeuf", "qty": 3}, {"id": "sucre", "qty": 0.15},
+      {"id": "beurre", "qty": 0.1}, {"id": "farine", "qty": 0.08}, {"id": "levure", "qty": 0.5}
+    ],
+    "steps": [
+      "Mixer grossièrement les cerneaux de noix.",
+      "Fouetter les œufs avec le sucre, ajouter le beurre fondu, la farine, la levure et les noix.",
+      "Verser dans un moule beurré et cuire 35 minutes à 180 °C."
+    ]
+  },
+  {
+    "id": "flamiche_poireaux", "name": "Flamiche aux poireaux", "category": "PLAT", "region": "Picardie",
+    "prepMinutes": 20, "cookMinutes": 40,
+    "ingredients": [
+      {"id": "pate_brisee", "qty": 1}, {"id": "poireau", "qty": 0.8}, {"id": "oeuf", "qty": 3},
+      {"id": "creme", "qty": 0.2}, {"id": "beurre", "qty": 0.03}, {"id": "gruyere", "qty": 0.05}, {"id": "laitue", "qty": 1}
+    ],
+    "steps": [
+      "Émincer les poireaux et les faire fondre 15 minutes dans le beurre.",
+      "Battre les œufs avec la crème, le fromage, sel et poivre, ajouter les poireaux.",
+      "Verser sur la pâte et cuire 35 minutes à 190 °C. Servir avec une salade."
+    ]
+  },
+  {
+    "id": "quiche_lorraine", "name": "Quiche lorraine", "category": "PLAT", "region": "Lorraine",
+    "prepMinutes": 15, "cookMinutes": 35,
+    "ingredients": [
+      {"id": "pate_brisee", "qty": 1}, {"id": "lardons", "qty": 0.2}, {"id": "oeuf", "qty": 3},
+      {"id": "creme", "qty": 0.2}, {"id": "lait", "qty": 0.2}, {"id": "muscade", "qty": 0.1}, {"id": "laitue", "qty": 1}
+    ],
+    "steps": [
+      "Faire dorer les lardons à sec et les répartir sur la pâte.",
+      "Battre les œufs avec la crème, le lait, poivre et muscade, verser sur les lardons.",
+      "Cuire 35 minutes à 190 °C. Servir avec une salade verte."
+    ]
+  },
+  {
+    "id": "poulet_roti", "name": "Poulet rôti et pommes de terre", "category": "PLAT",
+    "prepMinutes": 15, "cookMinutes": 75,
+    "ingredients": [
+      {"id": "poulet_entier", "qty": 1}, {"id": "pomme_de_terre", "qty": 1.0}, {"id": "ail", "qty": 0.5},
+      {"id": "beurre", "qty": 0.03}, {"id": "herbes_provence", "qty": 1}
+    ],
+    "steps": [
+      "Badigeonner le poulet de beurre, saler, poivrer, parsemer d'herbes.",
+      "Le placer dans un plat entouré des pommes de terre en quartiers et des gousses d'ail.",
+      "Rôtir 1 h 15 à 200 °C en arrosant régulièrement. Garder la carcasse pour un bouillon."
+    ]
+  },
+  {
+    "id": "colin_poireaux", "name": "Colin en papillote, fondue de poireaux", "category": "PLAT",
+    "prepMinutes": 15, "cookMinutes": 25,
+    "ingredients": [
+      {"id": "colin", "qty": 0.6}, {"id": "poireau", "qty": 0.6}, {"id": "creme", "qty": 0.1},
+      {"id": "beurre", "qty": 0.02}, {"id": "citron", "qty": 1}, {"id": "riz", "qty": 0.3}
+    ],
+    "steps": [
+      "Faire fondre les poireaux émincés 15 minutes dans le beurre, ajouter la crème.",
+      "Répartir sur des feuilles de papier cuisson, poser le poisson, un filet de citron, sel et poivre.",
+      "Fermer les papillotes et cuire 15 minutes à 200 °C. Servir avec le riz."
+    ]
+  },
+  {
+    "id": "moules_marinieres", "name": "Moules marinières et frites au four", "category": "PLAT",
+    "prepMinutes": 20, "cookMinutes": 35, "months": [1, 7, 8, 9, 10, 11, 12],
+    "ingredients": [
+      {"id": "moules", "qty": 2.0}, {"id": "echalote", "qty": 0.1}, {"id": "vin_blanc", "qty": 0.2},
+      {"id": "persil", "qty": 1}, {"id": "beurre", "qty": 0.03}, {"id": "pomme_de_terre", "qty": 1.0}, {"id": "huile", "qty": 0.04}
+    ],
+    "steps": [
+      "Couper les pommes de terre en frites, les mélanger avec l'huile et cuire 35 minutes à 220 °C.",
+      "Gratter et laver les moules. Faire suer les échalotes dans le beurre.",
+      "Ajouter le vin et les moules, couvrir et cuire 5 minutes à feu vif en remuant. Parsemer de persil."
+    ]
+  },
+  {
+    "id": "salade_lyonnaise", "name": "Salade lyonnaise", "category": "PLAT", "region": "Lyon",
+    "prepMinutes": 15, "cookMinutes": 10,
+    "ingredients": [
+      {"id": "frisee", "qty": 1}, {"id": "lardons", "qty": 0.2}, {"id": "oeuf", "qty": 4},
+      {"id": "pain", "qty": 0.5}, {"id": "huile", "qty": 0.04}, {"id": "vinaigre", "qty": 0.03}, {"id": "moutarde", "qty": 0.01}
+    ],
+    "steps": [
+      "Faire dorer les lardons, puis les croûtons de pain dans leur graisse.",
+      "Pocher les œufs 3 minutes dans l'eau frémissante vinaigrée.",
+      "Dresser la frisée avec la vinaigrette moutardée, les lardons, les croûtons et un œuf par assiette."
+    ]
+  },
+  {
+    "id": "porc_petits_pois", "name": "Sauté de porc aux petits pois et carottes", "category": "PLAT",
+    "prepMinutes": 20, "cookMinutes": 50,
+    "ingredients": [
+      {"id": "porc_saute", "qty": 0.8}, {"id": "petits_pois", "qty": 0.8}, {"id": "carotte", "qty": 0.4},
+      {"id": "oignon", "qty": 0.1}, {"id": "lardons", "qty": 0.1}, {"id": "bouillon", "qty": 1}, {"id": "laitue", "qty": 0.5}
+    ],
+    "steps": [
+      "Faire dorer la viande en morceaux avec l'oignon et les lardons.",
+      "Ajouter les carottes et 30 cl de bouillon, mijoter 30 minutes.",
+      "Ajouter les petits pois écossés et la laitue émincée, cuire encore 15 minutes."
+    ]
+  },
+  {
+    "id": "asperges_oeufs", "name": "Asperges vertes, œufs mollets et jambon", "category": "PLAT",
+    "prepMinutes": 15, "cookMinutes": 15,
+    "ingredients": [
+      {"id": "asperge", "qty": 1.0}, {"id": "oeuf", "qty": 8}, {"id": "jambon", "qty": 0.2},
+      {"id": "pomme_de_terre", "qty": 0.6}, {"id": "beurre", "qty": 0.03}
+    ],
+    "steps": [
+      "Cuire les pommes de terre nouvelles à l'eau 20 minutes.",
+      "Casser la base des asperges et les cuire 8 minutes à l'eau salée.",
+      "Cuire les œufs 6 minutes, les rafraîchir et les écaler. Servir le tout avec le jambon et une noisette de beurre."
+    ]
+  },
+  {
+    "id": "tarte_epinards_chevre", "name": "Tarte épinards-chèvre", "category": "PLAT",
+    "prepMinutes": 20, "cookMinutes": 35,
+    "ingredients": [
+      {"id": "pate_brisee", "qty": 1}, {"id": "epinard", "qty": 0.5}, {"id": "chevre", "qty": 0.15},
+      {"id": "oeuf", "qty": 3}, {"id": "creme", "qty": 0.2}, {"id": "ail", "qty": 0.1}
+    ],
+    "steps": [
+      "Faire tomber les épinards à la poêle avec l'ail, bien les égoutter.",
+      "Battre œufs et crème, ajouter les épinards, saler et poivrer.",
+      "Verser sur la pâte, poser des rondelles de chèvre et cuire 35 minutes à 190 °C."
+    ]
+  },
+  {
+    "id": "radis_beurre", "name": "Radis beurre et pain frais", "category": "ENTREE",
+    "prepMinutes": 5, "cookMinutes": 0,
+    "ingredients": [
+      {"id": "radis", "qty": 1}, {"id": "beurre", "qty": 0.05}, {"id": "pain", "qty": 0.5}
+    ],
+    "steps": [
+      "Laver les radis en gardant un peu de fanes.",
+      "Servir avec du beurre demi-sel, du pain et de la fleur de sel."
+    ]
+  },
+  {
+    "id": "salade_nicoise", "name": "Salade niçoise", "category": "PLAT", "region": "Nice",
+    "prepMinutes": 25, "cookMinutes": 15,
+    "ingredients": [
+      {"id": "tomate", "qty": 0.6}, {"id": "haricot_vert", "qty": 0.3}, {"id": "oeuf", "qty": 4},
+      {"id": "thon", "qty": 0.2}, {"id": "pomme_de_terre", "qty": 0.4}, {"id": "olives", "qty": 0.08},
+      {"id": "poivron", "qty": 0.15}, {"id": "huile_olive", "qty": 0.05}, {"id": "vinaigre", "qty": 0.02}
+    ],
+    "steps": [
+      "Cuire les haricots verts 8 minutes et les pommes de terre 20 minutes, les œufs 9 minutes.",
+      "Couper tomates et poivron, disposer avec les légumes refroidis, le thon et les olives.",
+      "Ajouter les œufs en quartiers et une vinaigrette à l'huile d'olive."
+    ]
+  },
+  {
+    "id": "ratatouille", "name": "Ratatouille et riz", "category": "PLAT", "region": "Provence",
+    "prepMinutes": 25, "cookMinutes": 50,
+    "ingredients": [
+      {"id": "courgette", "qty": 0.5}, {"id": "aubergine", "qty": 0.4}, {"id": "poivron", "qty": 0.3},
+      {"id": "tomate", "qty": 0.6}, {"id": "oignon", "qty": 0.15}, {"id": "ail", "qty": 0.3},
+      {"id": "huile_olive", "qty": 0.06}, {"id": "herbes_provence", "qty": 1}, {"id": "riz", "qty": 0.3}
+    ],
+    "steps": [
+      "Couper tous les légumes en dés.",
+      "Faire revenir oignons et poivrons dans l'huile, puis aubergines, courgettes, ail et tomates.",
+      "Ajouter les herbes, couvrir et mijoter 45 minutes. Servir avec le riz (ou des œufs au plat)."
+    ]
+  },
+  {
+    "id": "tomates_farcies", "name": "Tomates farcies", "category": "PLAT",
+    "prepMinutes": 25, "cookMinutes": 50,
+    "ingredients": [
+      {"id": "tomate", "qty": 1.3}, {"id": "chair_saucisse", "qty": 0.5}, {"id": "riz", "qty": 0.2},
+      {"id": "oignon", "qty": 0.1}, {"id": "persil", "qty": 0.5}, {"id": "ail", "qty": 0.2}
+    ],
+    "steps": [
+      "Couper le chapeau des tomates et les évider. Garder la pulpe.",
+      "Mélanger la chair à saucisse avec l'oignon, l'ail et le persil hachés. Farcir les tomates.",
+      "Mettre le riz cru et la pulpe au fond du plat avec 20 cl d'eau, poser les tomates et leurs chapeaux.",
+      "Cuire 50 minutes à 180 °C."
+    ]
+  },
+  {
+    "id": "tian_provencal", "name": "Tian provençal et chèvre", "category": "PLAT", "region": "Provence",
+    "prepMinutes": 20, "cookMinutes": 60,
+    "ingredients": [
+      {"id": "courgette", "qty": 0.6}, {"id": "tomate", "qty": 0.6}, {"id": "aubergine", "qty": 0.3},
+      {"id": "oignon", "qty": 0.15}, {"id": "huile_olive", "qty": 0.05}, {"id": "herbes_provence", "qty": 1},
+      {"id": "chevre", "qty": 0.15}, {"id": "pain", "qty": 1}
+    ],
+    "steps": [
+      "Couper les légumes en rondelles fines, les ranger en alternant dans un plat sur un lit d'oignons.",
+      "Arroser d'huile d'olive, saler, poivrer et parsemer d'herbes.",
+      "Cuire 1 heure à 180 °C, ajouter le chèvre 10 minutes avant la fin. Servir avec du pain."
+    ]
+  },
+  {
+    "id": "poulet_basquaise", "name": "Poulet basquaise", "category": "PLAT", "region": "Pays basque",
+    "prepMinutes": 20, "cookMinutes": 50,
+    "ingredients": [
+      {"id": "cuisse_poulet", "qty": 1.2}, {"id": "poivron", "qty": 0.5}, {"id": "tomate", "qty": 0.6},
+      {"id": "oignon", "qty": 0.15}, {"id": "ail", "qty": 0.2}, {"id": "huile_olive", "qty": 0.03}, {"id": "riz", "qty": 0.3}
+    ],
+    "steps": [
+      "Faire dorer les cuisses de poulet dans une cocotte, réserver.",
+      "Faire revenir oignons, poivrons en lanières et ail, ajouter les tomates.",
+      "Remettre le poulet, couvrir et mijoter 40 minutes. Servir avec le riz."
+    ]
+  },
+  {
+    "id": "gratin_courgettes", "name": "Gratin de courgettes", "category": "PLAT",
+    "prepMinutes": 15, "cookMinutes": 40,
+    "ingredients": [
+      {"id": "courgette", "qty": 1.0}, {"id": "oeuf", "qty": 3}, {"id": "creme", "qty": 0.2},
+      {"id": "gruyere", "qty": 0.1}, {"id": "ail", "qty": 0.1}, {"id": "jambon", "qty": 0.16}
+    ],
+    "steps": [
+      "Couper les courgettes en rondelles et les faire revenir 10 minutes avec l'ail.",
+      "Les disposer dans un plat avec le jambon en dés.",
+      "Battre œufs, crème et fromage, verser dessus et cuire 30 minutes à 190 °C."
+    ]
+  },
+  {
+    "id": "gratin_coquillettes", "name": "Gratin de coquillettes au jambon", "category": "PLAT",
+    "prepMinutes": 10, "cookMinutes": 25,
+    "ingredients": [
+      {"id": "pates", "qty": 0.4}, {"id": "jambon", "qty": 0.2}, {"id": "creme", "qty": 0.2},
+      {"id": "gruyere", "qty": 0.12}, {"id": "laitue", "qty": 1}
+    ],
+    "steps": [
+      "Cuire les coquillettes al dente.",
+      "Mélanger avec le jambon en dés, la crème et la moitié du fromage.",
+      "Parsemer du reste de fromage et gratiner 15 minutes à 200 °C. Servir avec une salade."
+    ]
+  },
+  {
+    "id": "croque_monsieur", "name": "Croque-monsieur et salade", "category": "PLAT",
+    "prepMinutes": 10, "cookMinutes": 15,
+    "ingredients": [
+      {"id": "pain_de_mie", "qty": 0.3}, {"id": "jambon", "qty": 0.16}, {"id": "gruyere", "qty": 0.12},
+      {"id": "beurre", "qty": 0.03}, {"id": "lait", "qty": 0.1}, {"id": "laitue", "qty": 1}
+    ],
+    "steps": [
+      "Beurrer les tranches de pain de mie.",
+      "Garnir de jambon et de fromage, refermer et parsemer de fromage.",
+      "Cuire 15 minutes à 200 °C. Servir avec une salade verte."
+    ]
+  },
+  {
+    "id": "omelette_pdt", "name": "Omelette aux pommes de terre et fines herbes", "category": "PLAT",
+    "prepMinutes": 10, "cookMinutes": 25,
+    "ingredients": [
+      {"id": "oeuf", "qty": 8}, {"id": "pomme_de_terre", "qty": 0.6}, {"id": "oignon", "qty": 0.1},
+      {"id": "persil", "qty": 0.5}, {"id": "huile", "qty": 0.03}, {"id": "laitue", "qty": 1}
+    ],
+    "steps": [
+      "Faire dorer les pommes de terre en petits dés avec l'oignon 15 minutes.",
+      "Battre les œufs avec le persil, sel et poivre, verser dans la poêle.",
+      "Cuire à feu doux 8 minutes, retourner et finir 2 minutes. Servir avec une salade."
+    ]
+  },
+  {
+    "id": "galettes_completes", "name": "Galettes de sarrasin complètes", "category": "PLAT", "region": "Bretagne",
+    "prepMinutes": 15, "cookMinutes": 30,
+    "ingredients": [
+      {"id": "farine_sarrasin", "qty": 0.25}, {"id": "oeuf", "qty": 9}, {"id": "jambon", "qty": 0.24},
+      {"id": "gruyere", "qty": 0.15}, {"id": "beurre", "qty": 0.04}
+    ],
+    "steps": [
+      "Mélanger la farine de sarrasin avec 1 œuf, 50 cl d'eau et une pincée de sel. Laisser reposer 1 heure si possible.",
+      "Cuire une galette dans une poêle beurrée, la retourner.",
+      "Garnir de fromage, jambon et un œuf, plier les bords et cuire jusqu'à ce que le blanc soit pris."
+    ]
+  },
+  {
+    "id": "crepes", "name": "Crêpes", "category": "DESSERT", "region": "Bretagne",
+    "prepMinutes": 10, "cookMinutes": 30,
+    "ingredients": [
+      {"id": "farine", "qty": 0.25}, {"id": "oeuf", "qty": 3}, {"id": "lait", "qty": 0.5},
+      {"id": "sucre", "qty": 0.03}, {"id": "beurre", "qty": 0.03}
+    ],
+    "steps": [
+      "Mélanger farine, sucre et œufs, puis ajouter le lait petit à petit en fouettant.",
+      "Ajouter le beurre fondu et laisser reposer 30 minutes.",
+      "Cuire les crêpes dans une poêle chaude légèrement graissée."
+    ]
+  },
+  {
+    "id": "tarte_pommes", "name": "Tarte aux pommes", "category": "DESSERT",
+    "prepMinutes": 20, "cookMinutes": 35,
+    "ingredients": [
+      {"id": "pate_brisee", "qty": 1}, {"id": "pomme", "qty": 0.8}, {"id": "sucre", "qty": 0.05},
+      {"id": "beurre", "qty": 0.02}, {"id": "sucre_vanille", "qty": 1}
+    ],
+    "steps": [
+      "Éplucher les pommes et les couper en fines lamelles.",
+      "Les disposer en rosace sur la pâte, saupoudrer de sucre et de sucre vanillé, parsemer de beurre.",
+      "Cuire 35 minutes à 200 °C."
+    ]
+  },
+  {
+    "id": "poires_chocolat", "name": "Poires pochées, sauce chocolat", "category": "DESSERT",
+    "prepMinutes": 15, "cookMinutes": 25,
+    "ingredients": [
+      {"id": "poire", "qty": 0.8}, {"id": "sucre", "qty": 0.1}, {"id": "chocolat", "qty": 0.1},
+      {"id": "creme", "qty": 0.1}, {"id": "sucre_vanille", "qty": 1}
+    ],
+    "steps": [
+      "Éplucher les poires en gardant la queue.",
+      "Les pocher 20 minutes dans 1 L d'eau avec le sucre et le sucre vanillé.",
+      "Faire fondre le chocolat avec la crème et napper les poires refroidies."
+    ]
+  },
+  {
+    "id": "riz_au_lait", "name": "Riz au lait", "category": "DESSERT",
+    "prepMinutes": 5, "cookMinutes": 40,
+    "ingredients": [
+      {"id": "riz_rond", "qty": 0.15}, {"id": "lait", "qty": 1.0}, {"id": "sucre", "qty": 0.08}, {"id": "sucre_vanille", "qty": 2}
+    ],
+    "steps": [
+      "Porter le lait à ébullition avec le sucre vanillé.",
+      "Verser le riz et cuire 35 à 40 minutes à feu très doux en remuant souvent.",
+      "Ajouter le sucre hors du feu et laisser refroidir."
+    ]
+  },
+  {
+    "id": "clafoutis_cerises", "name": "Clafoutis aux cerises", "category": "DESSERT", "region": "Limousin",
+    "prepMinutes": 15, "cookMinutes": 40,
+    "ingredients": [
+      {"id": "cerise", "qty": 0.5}, {"id": "oeuf", "qty": 3}, {"id": "farine", "qty": 0.08},
+      {"id": "sucre", "qty": 0.1}, {"id": "lait", "qty": 0.3}, {"id": "beurre", "qty": 0.02}
+    ],
+    "steps": [
+      "Laver et équeuter les cerises, sans les dénoyauter (c'est la tradition).",
+      "Fouetter œufs et sucre, ajouter la farine puis le lait.",
+      "Verser sur les cerises dans un plat beurré et cuire 40 minutes à 180 °C."
+    ]
+  },
+  {
+    "id": "tarte_abricots", "name": "Tarte aux abricots", "category": "DESSERT",
+    "prepMinutes": 15, "cookMinutes": 35,
+    "ingredients": [
+      {"id": "pate_brisee", "qty": 1}, {"id": "abricot", "qty": 0.7}, {"id": "sucre", "qty": 0.06},
+      {"id": "oeuf", "qty": 1}, {"id": "creme", "qty": 0.1}
+    ],
+    "steps": [
+      "Couper les abricots en deux et les dénoyauter.",
+      "Les disposer sur la pâte, face bombée vers le bas.",
+      "Battre l'œuf avec la crème et le sucre, verser et cuire 35 minutes à 190 °C."
+    ]
+  },
+  {
+    "id": "fraises_chantilly", "name": "Fraises à la chantilly", "category": "DESSERT",
+    "prepMinutes": 15, "cookMinutes": 0,
+    "ingredients": [
+      {"id": "fraise", "qty": 0.5}, {"id": "creme", "qty": 0.2}, {"id": "sucre", "qty": 0.04}, {"id": "sucre_vanille", "qty": 1}
+    ],
+    "steps": [
+      "Laver puis équeuter les fraises, les couper en deux et les sucrer légèrement.",
+      "Monter la crème bien froide en chantilly avec le sucre vanillé.",
+      "Servir aussitôt."
+    ]
+  },
+  {
+    "id": "veloute_brocoli", "name": "Velouté de brocoli", "category": "SOUPE",
+    "prepMinutes": 10, "cookMinutes": 25,
+    "ingredients": [
+      {"id": "brocoli", "qty": 0.7}, {"id": "pomme_de_terre", "qty": 0.2}, {"id": "oignon", "qty": 0.1},
+      {"id": "creme", "qty": 0.1}, {"id": "bouillon", "qty": 1}
+    ],
+    "steps": [
+      "Faire revenir l'oignon, ajouter le brocoli en bouquets et la pomme de terre.",
+      "Couvrir d'1 L d'eau avec le bouillon et cuire 20 minutes.",
+      "Mixer avec la crème."
+    ]
+  },
+  {
+    "id": "veloute_panais", "name": "Velouté de panais et carottes", "category": "SOUPE",
+    "prepMinutes": 15, "cookMinutes": 30,
+    "ingredients": [
+      {"id": "panais", "qty": 0.5}, {"id": "carotte", "qty": 0.3}, {"id": "oignon", "qty": 0.1},
+      {"id": "creme", "qty": 0.1}, {"id": "bouillon", "qty": 1}
+    ],
+    "steps": [
+      "Éplucher et couper panais et carottes.",
+      "Faire revenir l'oignon, ajouter les légumes, 1 L d'eau et le bouillon.",
+      "Cuire 25 minutes et mixer avec la crème."
+    ]
+  },
+  {
+    "id": "salade_concombre", "name": "Concombre à la crème", "category": "ENTREE",
+    "prepMinutes": 10, "cookMinutes": 0,
+    "ingredients": [
+      {"id": "concombre", "qty": 1}, {"id": "creme", "qty": 0.1}, {"id": "citron", "qty": 0.5}
+    ],
+    "steps": [
+      "Éplucher et couper le concombre en fines rondelles.",
+      "Mélanger avec la crème, le jus de citron, sel et poivre."
+    ]
+  }
+]

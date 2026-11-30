@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Une feuille stylisée -->
+    <path android:fillColor="#FFF4D6"
+        android:pathData="M54,30 C70,34 78,48 74,64 C70,76 58,80 46,76 C38,60 40,42 54,30 Z" />
+    <path android:strokeColor="#2E6B3F" android:strokeWidth="3"
+        android:pathData="M48,74 C52,60 58,46 64,38" />
+</vector>
