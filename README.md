@@ -39,5 +39,5 @@ promotions réels des magasins arrivent à l'étape 3.
 
 Avec Android Studio : ouvrir le dossier et lancer `app`.
 
-Sur GitHub : chaque envoi sur `main` construit l'APK automatiquement (onglet
-Actions, artefact `repas-de-saison-apk`).
+Sur GitHub : chaque envoi sur `main` construit l'APK et le publie dans les
+Releases. Pour l'installer sur un téléphone, voir [INSTALLATION.md](INSTALLATION.md).

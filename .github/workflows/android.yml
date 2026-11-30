@@ -6,6 +6,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -15,14 +18,27 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - uses: android-actions/setup-android@v3
+      # Le SDK Android est déjà installé sur les machines ubuntu-latest de GitHub.
       - uses: gradle/actions/setup-gradle@v4
       - name: Tests du moteur (recettes, saisons, menu, courses)
         run: ./gradlew :core:test
       - name: Construire l'APK
-        run: ./gradlew :app:assembleDebug
-      - name: Publier l'APK
+        run: |
+          ./gradlew :app:assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk repas-de-saison.apk
+      - name: Garder l'APK dans les artefacts
         uses: actions/upload-artifact@v4
         with:
           name: repas-de-saison-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: repas-de-saison.apk
+      - name: Publier la version (téléchargement depuis la page Releases)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.${{ github.run_number }}
+          name: Repas de saison 0.1.${{ github.run_number }}
+          body: |
+            Version construite automatiquement depuis `main`.
+            Pour l'installer sur Android, voir INSTALLATION.md.
+          files: repas-de-saison.apk
+          make_latest: true
