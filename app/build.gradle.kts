@@ -18,6 +18,8 @@ android {
         val build = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
         versionCode = build
         versionName = "0.2.$build"
+        // Uniquement les processeurs des téléphones (pas les émulateurs) : APK plus léger.
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
     }
 
     buildTypes {
