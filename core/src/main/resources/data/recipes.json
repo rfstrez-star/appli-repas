@@ -1,640 +1,2637 @@
 [
-  {
-    "id": "soupe_poireaux_pdt", "name": "Soupe poireaux-pommes de terre", "category": "SOUPE",
-    "prepMinutes": 15, "cookMinutes": 30,
-    "ingredients": [
-      {"id": "poireau", "qty": 0.6}, {"id": "pomme_de_terre", "qty": 0.6}, {"id": "oignon", "qty": 0.1},
-      {"id": "beurre", "qty": 0.02}, {"id": "creme", "qty": 0.1}, {"id": "bouillon", "qty": 1}
-    ],
-    "steps": [
-      "Émincer l'oignon et les poireaux, les faire suer 5 minutes dans le beurre.",
-      "Ajouter les pommes de terre en dés, couvrir d'1,5 L d'eau avec le cube de bouillon.",
-      "Cuire 25 minutes à feu moyen.",
-      "Mixer, ajouter la crème, saler et poivrer."
-    ]
-  },
-  {
-    "id": "veloute_courge", "name": "Velouté de potimarron", "category": "SOUPE",
-    "prepMinutes": 15, "cookMinutes": 30,
-    "ingredients": [
-      {"id": "courge", "qty": 1.2}, {"id": "oignon", "qty": 0.1}, {"id": "pomme_de_terre", "qty": 0.2},
-      {"id": "creme", "qty": 0.1}, {"id": "bouillon", "qty": 1}, {"id": "muscade", "qty": 0.1}
-    ],
-    "steps": [
-      "Laver le potimarron (inutile de l'éplucher), le couper en morceaux en retirant les graines.",
-      "Faire revenir l'oignon, ajouter la courge, la pomme de terre et 1 L d'eau avec le bouillon.",
-      "Cuire 25 minutes, mixer avec la crème et une pointe de muscade."
-    ]
-  },
-  {
-    "id": "soupe_carottes", "name": "Velouté de carottes au cumin", "category": "SOUPE",
-    "prepMinutes": 15, "cookMinutes": 25,
-    "ingredients": [
-      {"id": "carotte", "qty": 0.8}, {"id": "oignon", "qty": 0.1}, {"id": "pomme_de_terre", "qty": 0.2},
-      {"id": "creme", "qty": 0.05}, {"id": "bouillon", "qty": 1}
-    ],
-    "steps": [
-      "Éplucher et couper les carottes et la pomme de terre en rondelles.",
-      "Faire revenir l'oignon, ajouter les légumes, 1 L d'eau, le bouillon et une cuillère de cumin.",
-      "Cuire 25 minutes puis mixer avec la crème."
-    ]
-  },
-  {
-    "id": "soupe_oignon", "name": "Soupe à l'oignon gratinée", "category": "SOUPE", "region": "Paris",
-    "prepMinutes": 15, "cookMinutes": 45, "months": [1, 2, 3, 10, 11, 12],
-    "ingredients": [
-      {"id": "oignon", "qty": 0.8}, {"id": "beurre", "qty": 0.04}, {"id": "farine", "qty": 0.02},
-      {"id": "vin_blanc", "qty": 0.1}, {"id": "bouillon", "qty": 2}, {"id": "pain", "qty": 1}, {"id": "gruyere", "qty": 0.15}
-    ],
-    "steps": [
-      "Émincer finement les oignons et les faire dorer 20 minutes dans le beurre à feu doux.",
-      "Saupoudrer de farine, mouiller avec le vin blanc puis 1,5 L de bouillon. Cuire 20 minutes.",
-      "Verser dans des bols, couvrir de tranches de pain et de fromage, gratiner 5 minutes sous le gril."
-    ]
-  },
-  {
-    "id": "soupe_pistou", "name": "Soupe au pistou", "category": "SOUPE", "region": "Provence",
-    "prepMinutes": 25, "cookMinutes": 40,
-    "ingredients": [
-      {"id": "courgette", "qty": 0.4}, {"id": "haricot_vert", "qty": 0.25}, {"id": "pomme_de_terre", "qty": 0.3},
-      {"id": "carotte", "qty": 0.2}, {"id": "tomate", "qty": 0.3}, {"id": "pates", "qty": 0.1},
-      {"id": "basilic", "qty": 1}, {"id": "ail", "qty": 0.3}, {"id": "huile_olive", "qty": 0.05}, {"id": "gruyere", "qty": 0.05}
-    ],
-    "steps": [
-      "Couper tous les légumes en petits dés, les cuire 30 minutes dans 2 L d'eau salée.",
-      "Ajouter les pâtes et cuire 10 minutes de plus.",
-      "Piler le basilic avec l'ail et l'huile d'olive, l'ajouter hors du feu avec le fromage."
-    ]
-  },
-  {
-    "id": "gratin_dauphinois", "name": "Gratin dauphinois et salade", "category": "PLAT", "region": "Dauphiné",
-    "prepMinutes": 20, "cookMinutes": 75,
-    "ingredients": [
-      {"id": "pomme_de_terre", "qty": 1.2}, {"id": "lait", "qty": 0.5}, {"id": "creme", "qty": 0.25},
-      {"id": "ail", "qty": 0.2}, {"id": "beurre", "qty": 0.01}, {"id": "muscade", "qty": 0.1}, {"id": "frisee", "qty": 1}
-    ],
-    "steps": [
-      "Éplucher les pommes de terre et les couper en fines rondelles, sans les laver.",
-      "Les cuire 10 minutes dans le lait avec l'ail écrasé, sel, poivre et muscade.",
-      "Verser dans un plat beurré, napper de crème et cuire 1 heure à 160 °C.",
-      "Servir avec la salade vinaigrette. Le vrai dauphinois ne contient pas de fromage."
-    ]
-  },
-  {
-    "id": "hachis_parmentier", "name": "Hachis Parmentier", "category": "PLAT",
-    "prepMinutes": 25, "cookMinutes": 30,
-    "ingredients": [
-      {"id": "boeuf_hache", "qty": 0.5}, {"id": "pomme_de_terre", "qty": 1.0}, {"id": "oignon", "qty": 0.15},
-      {"id": "lait", "qty": 0.2}, {"id": "beurre", "qty": 0.04}, {"id": "gruyere", "qty": 0.08}
-    ],
-    "steps": [
-      "Cuire les pommes de terre à l'eau et les écraser en purée avec le lait et le beurre.",
-      "Faire revenir l'oignon puis la viande hachée, saler, poivrer.",
-      "Dans un plat, étaler la viande, couvrir de purée et de fromage.",
-      "Gratiner 20 minutes à 200 °C."
-    ]
-  },
-  {
-    "id": "endives_jambon", "name": "Endives au jambon", "category": "PLAT", "region": "Nord",
-    "prepMinutes": 20, "cookMinutes": 45,
-    "ingredients": [
-      {"id": "endive", "qty": 0.8}, {"id": "jambon", "qty": 0.32}, {"id": "lait", "qty": 0.5},
-      {"id": "farine", "qty": 0.04}, {"id": "beurre", "qty": 0.04}, {"id": "gruyere", "qty": 0.1}, {"id": "muscade", "qty": 0.1}
-    ],
-    "steps": [
-      "Cuire les endives 20 minutes à la vapeur ou à la poêle, bien les égoutter.",
-      "Préparer une béchamel : beurre fondu, farine, puis lait en fouettant jusqu'à épaississement.",
-      "Rouler chaque endive dans une tranche de jambon, napper de béchamel et de fromage.",
-      "Gratiner 25 minutes à 200 °C."
-    ]
-  },
-  {
-    "id": "pot_au_feu", "name": "Pot-au-feu", "category": "PLAT",
-    "prepMinutes": 30, "cookMinutes": 180,
-    "ingredients": [
-      {"id": "boeuf_braiser", "qty": 1.0}, {"id": "poireau", "qty": 0.4}, {"id": "carotte", "qty": 0.5},
-      {"id": "navet", "qty": 0.4}, {"id": "celeri_rave", "qty": 0.5}, {"id": "pomme_de_terre", "qty": 0.6},
-      {"id": "oignon", "qty": 0.1}, {"id": "bouquet_garni", "qty": 1}
-    ],
-    "steps": [
-      "Mettre la viande dans l'eau froide, porter à frémissement et écumer.",
-      "Ajouter l'oignon, le bouquet garni, sel et poivre. Cuire 2 heures à petit feu.",
-      "Ajouter carottes, navets, poireaux et céleri, cuire 45 minutes.",
-      "Cuire les pommes de terre à part dans un peu de bouillon. Servir avec moutarde et gros sel."
-    ]
-  },
-  {
-    "id": "boeuf_bourguignon", "name": "Bœuf bourguignon", "category": "PLAT", "region": "Bourgogne",
-    "prepMinutes": 30, "cookMinutes": 180, "months": [1, 2, 3, 10, 11, 12],
-    "ingredients": [
-      {"id": "boeuf_braiser", "qty": 1.0}, {"id": "vin_rouge", "qty": 0.75}, {"id": "carotte", "qty": 0.3},
-      {"id": "oignon", "qty": 0.15}, {"id": "lardons", "qty": 0.15}, {"id": "champignon", "qty": 0.25},
-      {"id": "farine", "qty": 0.02}, {"id": "bouquet_garni", "qty": 1}, {"id": "pates", "qty": 0.4}
-    ],
-    "steps": [
-      "Faire dorer la viande en cubes dans une cocotte, réserver. Faire revenir lardons et oignons.",
-      "Remettre la viande, saupoudrer de farine, mouiller avec le vin et un verre d'eau.",
-      "Ajouter carottes et bouquet garni, mijoter 2 h 30 à couvert.",
-      "Ajouter les champignons 30 minutes avant la fin. Servir avec des pâtes."
-    ]
-  },
-  {
-    "id": "blanquette_dinde", "name": "Blanquette de dinde", "category": "PLAT",
-    "prepMinutes": 20, "cookMinutes": 60,
-    "ingredients": [
-      {"id": "dinde", "qty": 0.8}, {"id": "carotte", "qty": 0.3}, {"id": "champignon", "qty": 0.25},
-      {"id": "oignon", "qty": 0.1}, {"id": "creme", "qty": 0.2}, {"id": "farine", "qty": 0.03},
-      {"id": "beurre", "qty": 0.03}, {"id": "citron", "qty": 1}, {"id": "bouillon", "qty": 1}, {"id": "riz", "qty": 0.3}
-    ],
-    "steps": [
-      "Couvrir la dinde en morceaux d'eau avec le bouillon, l'oignon et les carottes. Cuire 45 minutes.",
-      "Faire un roux avec le beurre et la farine, ajouter 50 cl de bouillon de cuisson.",
-      "Ajouter les champignons, la crème et le jus de citron, remettre la viande 10 minutes.",
-      "Servir avec le riz."
-    ]
-  },
-  {
-    "id": "lentilles_saucisses", "name": "Lentilles aux saucisses", "category": "PLAT",
-    "prepMinutes": 15, "cookMinutes": 45,
-    "ingredients": [
-      {"id": "lentilles", "qty": 0.4}, {"id": "saucisse_toulouse", "qty": 0.5}, {"id": "carotte", "qty": 0.25},
-      {"id": "oignon", "qty": 0.1}, {"id": "lardons", "qty": 0.1}, {"id": "bouquet_garni", "qty": 1}
-    ],
-    "steps": [
-      "Faire revenir l'oignon et les lardons, ajouter les carottes en rondelles.",
-      "Ajouter les lentilles rincées, le bouquet garni et couvrir de 3 fois leur volume d'eau.",
-      "Cuire 30 minutes, ajouter les saucisses piquées et poursuivre 15 minutes. Saler en fin de cuisson."
-    ]
-  },
-  {
-    "id": "potee_chou", "name": "Potée au chou", "category": "PLAT", "region": "Auvergne",
-    "prepMinutes": 25, "cookMinutes": 120,
-    "ingredients": [
-      {"id": "chou_vert", "qty": 1}, {"id": "saucisse_fumee", "qty": 0.5}, {"id": "lardons", "qty": 0.15},
-      {"id": "carotte", "qty": 0.4}, {"id": "navet", "qty": 0.3}, {"id": "pomme_de_terre", "qty": 0.8},
-      {"id": "oignon", "qty": 0.1}, {"id": "bouquet_garni", "qty": 1}
-    ],
-    "steps": [
-      "Blanchir le chou coupé en quartiers 10 minutes dans l'eau bouillante.",
-      "Dans une grande cocotte, mettre lardons, saucisses, carottes, navets, oignon, bouquet garni et chou. Couvrir d'eau.",
-      "Mijoter 1 h 30, ajouter les pommes de terre et cuire 30 minutes de plus."
-    ]
-  },
-  {
-    "id": "gratin_chou_fleur", "name": "Gratin de chou-fleur", "category": "PLAT",
-    "prepMinutes": 15, "cookMinutes": 40,
-    "ingredients": [
-      {"id": "chou_fleur", "qty": 1}, {"id": "lait", "qty": 0.5}, {"id": "farine", "qty": 0.04},
-      {"id": "beurre", "qty": 0.04}, {"id": "gruyere", "qty": 0.1}, {"id": "jambon", "qty": 0.16}, {"id": "muscade", "qty": 0.1}
-    ],
-    "steps": [
-      "Cuire les bouquets de chou-fleur 10 minutes à l'eau salée, égoutter.",
-      "Préparer une béchamel avec le beurre, la farine et le lait, assaisonner de muscade.",
-      "Mélanger chou-fleur et jambon en dés dans un plat, napper de béchamel et de fromage.",
-      "Gratiner 25 minutes à 200 °C."
-    ]
-  },
-  {
-    "id": "tartiflette", "name": "Tartiflette", "category": "PLAT", "region": "Savoie",
-    "prepMinutes": 20, "cookMinutes": 45, "months": [1, 2, 3, 11, 12],
-    "ingredients": [
-      {"id": "pomme_de_terre", "qty": 1.0}, {"id": "reblochon", "qty": 1}, {"id": "lardons", "qty": 0.2},
-      {"id": "oignon", "qty": 0.15}, {"id": "creme", "qty": 0.1}, {"id": "vin_blanc", "qty": 0.05}, {"id": "mache", "qty": 0.15}
-    ],
-    "steps": [
-      "Cuire les pommes de terre à l'eau, les éplucher et les couper en rondelles.",
-      "Faire revenir oignons et lardons, déglacer au vin blanc.",
-      "Mélanger dans un plat avec les pommes de terre et la crème, poser le reblochon coupé en deux dans l'épaisseur.",
-      "Cuire 25 minutes à 200 °C. Servir avec la mâche."
-    ]
-  },
-  {
-    "id": "ravioles_gratinees", "name": "Ravioles du Dauphiné gratinées", "category": "PLAT", "region": "Royans",
-    "prepMinutes": 10, "cookMinutes": 20,
-    "ingredients": [
-      {"id": "ravioles", "qty": 0.48}, {"id": "creme", "qty": 0.2}, {"id": "gruyere", "qty": 0.08},
-      {"id": "champignon", "qty": 0.25}, {"id": "persil", "qty": 0.5}, {"id": "laitue", "qty": 1}
-    ],
-    "steps": [
-      "Faire sauter les champignons émincés avec un peu de persil.",
-      "Disposer les plaques de ravioles dans un plat, couvrir de champignons, de crème et de fromage.",
-      "Gratiner 15 minutes à 200 °C. Servir avec une salade verte."
-    ]
-  },
-  {
-    "id": "salade_saint_marcellin", "name": "Salade au Saint-Marcellin chaud et aux noix", "category": "PLAT", "region": "Dauphiné",
-    "prepMinutes": 15, "cookMinutes": 10,
-    "ingredients": [
-      {"id": "saint_marcellin", "qty": 2}, {"id": "mache", "qty": 0.2}, {"id": "noix", "qty": 0.06},
-      {"id": "pain", "qty": 1}, {"id": "lardons", "qty": 0.15}, {"id": "pomme", "qty": 0.3},
-      {"id": "huile", "qty": 0.04}, {"id": "vinaigre", "qty": 0.02}, {"id": "moutarde", "qty": 0.01}
-    ],
-    "steps": [
-      "Couper chaque Saint-Marcellin en deux et les poser sur des tranches de pain.",
-      "Passer 8 minutes au four à 200 °C. Faire dorer les lardons.",
-      "Dresser la mâche avec les pommes en lamelles, les noix et les lardons, arroser de vinaigrette.",
-      "Poser les toasts chauds sur la salade."
-    ]
-  },
-  {
-    "id": "gateau_noix", "name": "Gâteau aux noix de Grenoble", "category": "DESSERT", "region": "Dauphiné",
-    "prepMinutes": 20, "cookMinutes": 35,
-    "ingredients": [
-      {"id": "noix", "qty": 0.15}, {"id": "oeuf", "qty": 3}, {"id": "sucre", "qty": 0.15},
-      {"id": "beurre", "qty": 0.1}, {"id": "farine", "qty": 0.08}, {"id": "levure", "qty": 0.5}
-    ],
-    "steps": [
-      "Mixer grossièrement les cerneaux de noix.",
-      "Fouetter les œufs avec le sucre, ajouter le beurre fondu, la farine, la levure et les noix.",
-      "Verser dans un moule beurré et cuire 35 minutes à 180 °C."
-    ]
-  },
-  {
-    "id": "flamiche_poireaux", "name": "Flamiche aux poireaux", "category": "PLAT", "region": "Picardie",
-    "prepMinutes": 20, "cookMinutes": 40,
-    "ingredients": [
-      {"id": "pate_brisee", "qty": 1}, {"id": "poireau", "qty": 0.8}, {"id": "oeuf", "qty": 3},
-      {"id": "creme", "qty": 0.2}, {"id": "beurre", "qty": 0.03}, {"id": "gruyere", "qty": 0.05}, {"id": "laitue", "qty": 1}
-    ],
-    "steps": [
-      "Émincer les poireaux et les faire fondre 15 minutes dans le beurre.",
-      "Battre les œufs avec la crème, le fromage, sel et poivre, ajouter les poireaux.",
-      "Verser sur la pâte et cuire 35 minutes à 190 °C. Servir avec une salade."
-    ]
-  },
-  {
-    "id": "quiche_lorraine", "name": "Quiche lorraine", "category": "PLAT", "region": "Lorraine",
-    "prepMinutes": 15, "cookMinutes": 35,
-    "ingredients": [
-      {"id": "pate_brisee", "qty": 1}, {"id": "lardons", "qty": 0.2}, {"id": "oeuf", "qty": 3},
-      {"id": "creme", "qty": 0.2}, {"id": "lait", "qty": 0.2}, {"id": "muscade", "qty": 0.1}, {"id": "laitue", "qty": 1}
-    ],
-    "steps": [
-      "Faire dorer les lardons à sec et les répartir sur la pâte.",
-      "Battre les œufs avec la crème, le lait, poivre et muscade, verser sur les lardons.",
-      "Cuire 35 minutes à 190 °C. Servir avec une salade verte."
-    ]
-  },
-  {
-    "id": "poulet_roti", "name": "Poulet rôti et pommes de terre", "category": "PLAT",
-    "prepMinutes": 15, "cookMinutes": 75,
-    "ingredients": [
-      {"id": "poulet_entier", "qty": 1}, {"id": "pomme_de_terre", "qty": 1.0}, {"id": "ail", "qty": 0.5},
-      {"id": "beurre", "qty": 0.03}, {"id": "herbes_provence", "qty": 1}
-    ],
-    "steps": [
-      "Badigeonner le poulet de beurre, saler, poivrer, parsemer d'herbes.",
-      "Le placer dans un plat entouré des pommes de terre en quartiers et des gousses d'ail.",
-      "Rôtir 1 h 15 à 200 °C en arrosant régulièrement. Garder la carcasse pour un bouillon."
-    ]
-  },
-  {
-    "id": "colin_poireaux", "name": "Colin en papillote, fondue de poireaux", "category": "PLAT",
-    "prepMinutes": 15, "cookMinutes": 25,
-    "ingredients": [
-      {"id": "colin", "qty": 0.6}, {"id": "poireau", "qty": 0.6}, {"id": "creme", "qty": 0.1},
-      {"id": "beurre", "qty": 0.02}, {"id": "citron", "qty": 1}, {"id": "riz", "qty": 0.3}
-    ],
-    "steps": [
-      "Faire fondre les poireaux émincés 15 minutes dans le beurre, ajouter la crème.",
-      "Répartir sur des feuilles de papier cuisson, poser le poisson, un filet de citron, sel et poivre.",
-      "Fermer les papillotes et cuire 15 minutes à 200 °C. Servir avec le riz."
-    ]
-  },
-  {
-    "id": "moules_marinieres", "name": "Moules marinières et frites au four", "category": "PLAT",
-    "prepMinutes": 20, "cookMinutes": 35, "months": [1, 7, 8, 9, 10, 11, 12],
-    "ingredients": [
-      {"id": "moules", "qty": 2.0}, {"id": "echalote", "qty": 0.1}, {"id": "vin_blanc", "qty": 0.2},
-      {"id": "persil", "qty": 1}, {"id": "beurre", "qty": 0.03}, {"id": "pomme_de_terre", "qty": 1.0}, {"id": "huile", "qty": 0.04}
-    ],
-    "steps": [
-      "Couper les pommes de terre en frites, les mélanger avec l'huile et cuire 35 minutes à 220 °C.",
-      "Gratter et laver les moules. Faire suer les échalotes dans le beurre.",
-      "Ajouter le vin et les moules, couvrir et cuire 5 minutes à feu vif en remuant. Parsemer de persil."
-    ]
-  },
-  {
-    "id": "salade_lyonnaise", "name": "Salade lyonnaise", "category": "PLAT", "region": "Lyon",
-    "prepMinutes": 15, "cookMinutes": 10,
-    "ingredients": [
-      {"id": "frisee", "qty": 1}, {"id": "lardons", "qty": 0.2}, {"id": "oeuf", "qty": 4},
-      {"id": "pain", "qty": 0.5}, {"id": "huile", "qty": 0.04}, {"id": "vinaigre", "qty": 0.03}, {"id": "moutarde", "qty": 0.01}
-    ],
-    "steps": [
-      "Faire dorer les lardons, puis les croûtons de pain dans leur graisse.",
-      "Pocher les œufs 3 minutes dans l'eau frémissante vinaigrée.",
-      "Dresser la frisée avec la vinaigrette moutardée, les lardons, les croûtons et un œuf par assiette."
-    ]
-  },
-  {
-    "id": "porc_petits_pois", "name": "Sauté de porc aux petits pois et carottes", "category": "PLAT",
-    "prepMinutes": 20, "cookMinutes": 50,
-    "ingredients": [
-      {"id": "porc_saute", "qty": 0.8}, {"id": "petits_pois", "qty": 0.8}, {"id": "carotte", "qty": 0.4},
-      {"id": "oignon", "qty": 0.1}, {"id": "lardons", "qty": 0.1}, {"id": "bouillon", "qty": 1}, {"id": "laitue", "qty": 0.5}
-    ],
-    "steps": [
-      "Faire dorer la viande en morceaux avec l'oignon et les lardons.",
-      "Ajouter les carottes et 30 cl de bouillon, mijoter 30 minutes.",
-      "Ajouter les petits pois écossés et la laitue émincée, cuire encore 15 minutes."
-    ]
-  },
-  {
-    "id": "asperges_oeufs", "name": "Asperges vertes, œufs mollets et jambon", "category": "PLAT",
-    "prepMinutes": 15, "cookMinutes": 15,
-    "ingredients": [
-      {"id": "asperge", "qty": 1.0}, {"id": "oeuf", "qty": 8}, {"id": "jambon", "qty": 0.2},
-      {"id": "pomme_de_terre", "qty": 0.6}, {"id": "beurre", "qty": 0.03}
-    ],
-    "steps": [
-      "Cuire les pommes de terre nouvelles à l'eau 20 minutes.",
-      "Casser la base des asperges et les cuire 8 minutes à l'eau salée.",
-      "Cuire les œufs 6 minutes, les rafraîchir et les écaler. Servir le tout avec le jambon et une noisette de beurre."
-    ]
-  },
-  {
-    "id": "tarte_epinards_chevre", "name": "Tarte épinards-chèvre", "category": "PLAT",
-    "prepMinutes": 20, "cookMinutes": 35,
-    "ingredients": [
-      {"id": "pate_brisee", "qty": 1}, {"id": "epinard", "qty": 0.5}, {"id": "chevre", "qty": 0.15},
-      {"id": "oeuf", "qty": 3}, {"id": "creme", "qty": 0.2}, {"id": "ail", "qty": 0.1}
-    ],
-    "steps": [
-      "Faire tomber les épinards à la poêle avec l'ail, bien les égoutter.",
-      "Battre œufs et crème, ajouter les épinards, saler et poivrer.",
-      "Verser sur la pâte, poser des rondelles de chèvre et cuire 35 minutes à 190 °C."
-    ]
-  },
-  {
-    "id": "radis_beurre", "name": "Radis beurre et pain frais", "category": "ENTREE",
-    "prepMinutes": 5, "cookMinutes": 0,
-    "ingredients": [
-      {"id": "radis", "qty": 1}, {"id": "beurre", "qty": 0.05}, {"id": "pain", "qty": 0.5}
-    ],
-    "steps": [
-      "Laver les radis en gardant un peu de fanes.",
-      "Servir avec du beurre demi-sel, du pain et de la fleur de sel."
-    ]
-  },
-  {
-    "id": "salade_nicoise", "name": "Salade niçoise", "category": "PLAT", "region": "Nice",
-    "prepMinutes": 25, "cookMinutes": 15,
-    "ingredients": [
-      {"id": "tomate", "qty": 0.6}, {"id": "haricot_vert", "qty": 0.3}, {"id": "oeuf", "qty": 4},
-      {"id": "thon", "qty": 0.2}, {"id": "pomme_de_terre", "qty": 0.4}, {"id": "olives", "qty": 0.08},
-      {"id": "poivron", "qty": 0.15}, {"id": "huile_olive", "qty": 0.05}, {"id": "vinaigre", "qty": 0.02}
-    ],
-    "steps": [
-      "Cuire les haricots verts 8 minutes et les pommes de terre 20 minutes, les œufs 9 minutes.",
-      "Couper tomates et poivron, disposer avec les légumes refroidis, le thon et les olives.",
-      "Ajouter les œufs en quartiers et une vinaigrette à l'huile d'olive."
-    ]
-  },
-  {
-    "id": "ratatouille", "name": "Ratatouille et riz", "category": "PLAT", "region": "Provence",
-    "prepMinutes": 25, "cookMinutes": 50,
-    "ingredients": [
-      {"id": "courgette", "qty": 0.5}, {"id": "aubergine", "qty": 0.4}, {"id": "poivron", "qty": 0.3},
-      {"id": "tomate", "qty": 0.6}, {"id": "oignon", "qty": 0.15}, {"id": "ail", "qty": 0.3},
-      {"id": "huile_olive", "qty": 0.06}, {"id": "herbes_provence", "qty": 1}, {"id": "riz", "qty": 0.3}
-    ],
-    "steps": [
-      "Couper tous les légumes en dés.",
-      "Faire revenir oignons et poivrons dans l'huile, puis aubergines, courgettes, ail et tomates.",
-      "Ajouter les herbes, couvrir et mijoter 45 minutes. Servir avec le riz (ou des œufs au plat)."
-    ]
-  },
-  {
-    "id": "tomates_farcies", "name": "Tomates farcies", "category": "PLAT",
-    "prepMinutes": 25, "cookMinutes": 50,
-    "ingredients": [
-      {"id": "tomate", "qty": 1.3}, {"id": "chair_saucisse", "qty": 0.5}, {"id": "riz", "qty": 0.2},
-      {"id": "oignon", "qty": 0.1}, {"id": "persil", "qty": 0.5}, {"id": "ail", "qty": 0.2}
-    ],
-    "steps": [
-      "Couper le chapeau des tomates et les évider. Garder la pulpe.",
-      "Mélanger la chair à saucisse avec l'oignon, l'ail et le persil hachés. Farcir les tomates.",
-      "Mettre le riz cru et la pulpe au fond du plat avec 20 cl d'eau, poser les tomates et leurs chapeaux.",
-      "Cuire 50 minutes à 180 °C."
-    ]
-  },
-  {
-    "id": "tian_provencal", "name": "Tian provençal et chèvre", "category": "PLAT", "region": "Provence",
-    "prepMinutes": 20, "cookMinutes": 60,
-    "ingredients": [
-      {"id": "courgette", "qty": 0.6}, {"id": "tomate", "qty": 0.6}, {"id": "aubergine", "qty": 0.3},
-      {"id": "oignon", "qty": 0.15}, {"id": "huile_olive", "qty": 0.05}, {"id": "herbes_provence", "qty": 1},
-      {"id": "chevre", "qty": 0.15}, {"id": "pain", "qty": 1}
-    ],
-    "steps": [
-      "Couper les légumes en rondelles fines, les ranger en alternant dans un plat sur un lit d'oignons.",
-      "Arroser d'huile d'olive, saler, poivrer et parsemer d'herbes.",
-      "Cuire 1 heure à 180 °C, ajouter le chèvre 10 minutes avant la fin. Servir avec du pain."
-    ]
-  },
-  {
-    "id": "poulet_basquaise", "name": "Poulet basquaise", "category": "PLAT", "region": "Pays basque",
-    "prepMinutes": 20, "cookMinutes": 50,
-    "ingredients": [
-      {"id": "cuisse_poulet", "qty": 1.2}, {"id": "poivron", "qty": 0.5}, {"id": "tomate", "qty": 0.6},
-      {"id": "oignon", "qty": 0.15}, {"id": "ail", "qty": 0.2}, {"id": "huile_olive", "qty": 0.03}, {"id": "riz", "qty": 0.3}
-    ],
-    "steps": [
-      "Faire dorer les cuisses de poulet dans une cocotte, réserver.",
-      "Faire revenir oignons, poivrons en lanières et ail, ajouter les tomates.",
-      "Remettre le poulet, couvrir et mijoter 40 minutes. Servir avec le riz."
-    ]
-  },
-  {
-    "id": "gratin_courgettes", "name": "Gratin de courgettes", "category": "PLAT",
-    "prepMinutes": 15, "cookMinutes": 40,
-    "ingredients": [
-      {"id": "courgette", "qty": 1.0}, {"id": "oeuf", "qty": 3}, {"id": "creme", "qty": 0.2},
-      {"id": "gruyere", "qty": 0.1}, {"id": "ail", "qty": 0.1}, {"id": "jambon", "qty": 0.16}
-    ],
-    "steps": [
-      "Couper les courgettes en rondelles et les faire revenir 10 minutes avec l'ail.",
-      "Les disposer dans un plat avec le jambon en dés.",
-      "Battre œufs, crème et fromage, verser dessus et cuire 30 minutes à 190 °C."
-    ]
-  },
-  {
-    "id": "gratin_coquillettes", "name": "Gratin de coquillettes au jambon", "category": "PLAT",
-    "prepMinutes": 10, "cookMinutes": 25,
-    "ingredients": [
-      {"id": "pates", "qty": 0.4}, {"id": "jambon", "qty": 0.2}, {"id": "creme", "qty": 0.2},
-      {"id": "gruyere", "qty": 0.12}, {"id": "laitue", "qty": 1}
-    ],
-    "steps": [
-      "Cuire les coquillettes al dente.",
-      "Mélanger avec le jambon en dés, la crème et la moitié du fromage.",
-      "Parsemer du reste de fromage et gratiner 15 minutes à 200 °C. Servir avec une salade."
-    ]
-  },
-  {
-    "id": "croque_monsieur", "name": "Croque-monsieur et salade", "category": "PLAT",
-    "prepMinutes": 10, "cookMinutes": 15,
-    "ingredients": [
-      {"id": "pain_de_mie", "qty": 0.3}, {"id": "jambon", "qty": 0.16}, {"id": "gruyere", "qty": 0.12},
-      {"id": "beurre", "qty": 0.03}, {"id": "lait", "qty": 0.1}, {"id": "laitue", "qty": 1}
-    ],
-    "steps": [
-      "Beurrer les tranches de pain de mie.",
-      "Garnir de jambon et de fromage, refermer et parsemer de fromage.",
-      "Cuire 15 minutes à 200 °C. Servir avec une salade verte."
-    ]
-  },
-  {
-    "id": "omelette_pdt", "name": "Omelette aux pommes de terre et fines herbes", "category": "PLAT",
-    "prepMinutes": 10, "cookMinutes": 25,
-    "ingredients": [
-      {"id": "oeuf", "qty": 8}, {"id": "pomme_de_terre", "qty": 0.6}, {"id": "oignon", "qty": 0.1},
-      {"id": "persil", "qty": 0.5}, {"id": "huile", "qty": 0.03}, {"id": "laitue", "qty": 1}
-    ],
-    "steps": [
-      "Faire dorer les pommes de terre en petits dés avec l'oignon 15 minutes.",
-      "Battre les œufs avec le persil, sel et poivre, verser dans la poêle.",
-      "Cuire à feu doux 8 minutes, retourner et finir 2 minutes. Servir avec une salade."
-    ]
-  },
-  {
-    "id": "galettes_completes", "name": "Galettes de sarrasin complètes", "category": "PLAT", "region": "Bretagne",
-    "prepMinutes": 15, "cookMinutes": 30,
-    "ingredients": [
-      {"id": "farine_sarrasin", "qty": 0.25}, {"id": "oeuf", "qty": 9}, {"id": "jambon", "qty": 0.24},
-      {"id": "gruyere", "qty": 0.15}, {"id": "beurre", "qty": 0.04}
-    ],
-    "steps": [
-      "Mélanger la farine de sarrasin avec 1 œuf, 50 cl d'eau et une pincée de sel. Laisser reposer 1 heure si possible.",
-      "Cuire une galette dans une poêle beurrée, la retourner.",
-      "Garnir de fromage, jambon et un œuf, plier les bords et cuire jusqu'à ce que le blanc soit pris."
-    ]
-  },
-  {
-    "id": "crepes", "name": "Crêpes", "category": "DESSERT", "region": "Bretagne",
-    "prepMinutes": 10, "cookMinutes": 30,
-    "ingredients": [
-      {"id": "farine", "qty": 0.25}, {"id": "oeuf", "qty": 3}, {"id": "lait", "qty": 0.5},
-      {"id": "sucre", "qty": 0.03}, {"id": "beurre", "qty": 0.03}
-    ],
-    "steps": [
-      "Mélanger farine, sucre et œufs, puis ajouter le lait petit à petit en fouettant.",
-      "Ajouter le beurre fondu et laisser reposer 30 minutes.",
-      "Cuire les crêpes dans une poêle chaude légèrement graissée."
-    ]
-  },
-  {
-    "id": "tarte_pommes", "name": "Tarte aux pommes", "category": "DESSERT",
-    "prepMinutes": 20, "cookMinutes": 35,
-    "ingredients": [
-      {"id": "pate_brisee", "qty": 1}, {"id": "pomme", "qty": 0.8}, {"id": "sucre", "qty": 0.05},
-      {"id": "beurre", "qty": 0.02}, {"id": "sucre_vanille", "qty": 1}
-    ],
-    "steps": [
-      "Éplucher les pommes et les couper en fines lamelles.",
-      "Les disposer en rosace sur la pâte, saupoudrer de sucre et de sucre vanillé, parsemer de beurre.",
-      "Cuire 35 minutes à 200 °C."
-    ]
-  },
-  {
-    "id": "poires_chocolat", "name": "Poires pochées, sauce chocolat", "category": "DESSERT",
-    "prepMinutes": 15, "cookMinutes": 25,
-    "ingredients": [
-      {"id": "poire", "qty": 0.8}, {"id": "sucre", "qty": 0.1}, {"id": "chocolat", "qty": 0.1},
-      {"id": "creme", "qty": 0.1}, {"id": "sucre_vanille", "qty": 1}
-    ],
-    "steps": [
-      "Éplucher les poires en gardant la queue.",
-      "Les pocher 20 minutes dans 1 L d'eau avec le sucre et le sucre vanillé.",
-      "Faire fondre le chocolat avec la crème et napper les poires refroidies."
-    ]
-  },
-  {
-    "id": "riz_au_lait", "name": "Riz au lait", "category": "DESSERT",
-    "prepMinutes": 5, "cookMinutes": 40,
-    "ingredients": [
-      {"id": "riz_rond", "qty": 0.15}, {"id": "lait", "qty": 1.0}, {"id": "sucre", "qty": 0.08}, {"id": "sucre_vanille", "qty": 2}
-    ],
-    "steps": [
-      "Porter le lait à ébullition avec le sucre vanillé.",
-      "Verser le riz et cuire 35 à 40 minutes à feu très doux en remuant souvent.",
-      "Ajouter le sucre hors du feu et laisser refroidir."
-    ]
-  },
-  {
-    "id": "clafoutis_cerises", "name": "Clafoutis aux cerises", "category": "DESSERT", "region": "Limousin",
-    "prepMinutes": 15, "cookMinutes": 40,
-    "ingredients": [
-      {"id": "cerise", "qty": 0.5}, {"id": "oeuf", "qty": 3}, {"id": "farine", "qty": 0.08},
-      {"id": "sucre", "qty": 0.1}, {"id": "lait", "qty": 0.3}, {"id": "beurre", "qty": 0.02}
-    ],
-    "steps": [
-      "Laver et équeuter les cerises, sans les dénoyauter (c'est la tradition).",
-      "Fouetter œufs et sucre, ajouter la farine puis le lait.",
-      "Verser sur les cerises dans un plat beurré et cuire 40 minutes à 180 °C."
-    ]
-  },
-  {
-    "id": "tarte_abricots", "name": "Tarte aux abricots", "category": "DESSERT",
-    "prepMinutes": 15, "cookMinutes": 35,
-    "ingredients": [
-      {"id": "pate_brisee", "qty": 1}, {"id": "abricot", "qty": 0.7}, {"id": "sucre", "qty": 0.06},
-      {"id": "oeuf", "qty": 1}, {"id": "creme", "qty": 0.1}
-    ],
-    "steps": [
-      "Couper les abricots en deux et les dénoyauter.",
-      "Les disposer sur la pâte, face bombée vers le bas.",
-      "Battre l'œuf avec la crème et le sucre, verser et cuire 35 minutes à 190 °C."
-    ]
-  },
-  {
-    "id": "fraises_chantilly", "name": "Fraises à la chantilly", "category": "DESSERT",
-    "prepMinutes": 15, "cookMinutes": 0,
-    "ingredients": [
-      {"id": "fraise", "qty": 0.5}, {"id": "creme", "qty": 0.2}, {"id": "sucre", "qty": 0.04}, {"id": "sucre_vanille", "qty": 1}
-    ],
-    "steps": [
-      "Laver puis équeuter les fraises, les couper en deux et les sucrer légèrement.",
-      "Monter la crème bien froide en chantilly avec le sucre vanillé.",
-      "Servir aussitôt."
-    ]
-  },
-  {
-    "id": "veloute_brocoli", "name": "Velouté de brocoli", "category": "SOUPE",
-    "prepMinutes": 10, "cookMinutes": 25,
-    "ingredients": [
-      {"id": "brocoli", "qty": 0.7}, {"id": "pomme_de_terre", "qty": 0.2}, {"id": "oignon", "qty": 0.1},
-      {"id": "creme", "qty": 0.1}, {"id": "bouillon", "qty": 1}
-    ],
-    "steps": [
-      "Faire revenir l'oignon, ajouter le brocoli en bouquets et la pomme de terre.",
-      "Couvrir d'1 L d'eau avec le bouillon et cuire 20 minutes.",
-      "Mixer avec la crème."
-    ]
-  },
-  {
-    "id": "veloute_panais", "name": "Velouté de panais et carottes", "category": "SOUPE",
-    "prepMinutes": 15, "cookMinutes": 30,
-    "ingredients": [
-      {"id": "panais", "qty": 0.5}, {"id": "carotte", "qty": 0.3}, {"id": "oignon", "qty": 0.1},
-      {"id": "creme", "qty": 0.1}, {"id": "bouillon", "qty": 1}
-    ],
-    "steps": [
-      "Éplucher et couper panais et carottes.",
-      "Faire revenir l'oignon, ajouter les légumes, 1 L d'eau et le bouillon.",
-      "Cuire 25 minutes et mixer avec la crème."
-    ]
-  },
-  {
-    "id": "salade_concombre", "name": "Concombre à la crème", "category": "ENTREE",
-    "prepMinutes": 10, "cookMinutes": 0,
-    "ingredients": [
-      {"id": "concombre", "qty": 1}, {"id": "creme", "qty": 0.1}, {"id": "citron", "qty": 0.5}
-    ],
-    "steps": [
-      "Éplucher et couper le concombre en fines rondelles.",
-      "Mélanger avec la crème, le jus de citron, sel et poivre."
-    ]
-  }
+ {
+  "id": "boeuf_bourguignon",
+  "name": "Bœuf bourguignon et pommes de terre vapeur",
+  "category": "PLAT",
+  "protein": "BOEUF",
+  "region": "Bourgogne",
+  "difficulty": "Moyen",
+  "prepMinutes": 35,
+  "cookMinutes": 180,
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Cocotte en fonte de 5 L (ou faitout à fond épais)",
+   "Cuit-vapeur ou grande casserole"
+  ],
+  "ingredients": [
+   {
+    "id": "paleron",
+    "qty": 1.5,
+    "note": "en cubes de 4 à 5 cm"
+   },
+   {
+    "id": "lardons",
+    "qty": 0.2
+   },
+   {
+    "id": "vin_rouge",
+    "qty": 0.75,
+    "note": "une bouteille de rouge corsé, type côtes-du-rhône"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.4,
+    "note": "4 carottes en rondelles de 1 cm"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.2,
+    "note": "2 oignons émincés"
+   },
+   {
+    "id": "champignon",
+    "qty": 0.3,
+    "note": "coupés en quatre"
+   },
+   {
+    "id": "ail",
+    "qty": 0.3,
+    "note": "3 gousses écrasées"
+   },
+   {
+    "id": "farine",
+    "qty": 0.03,
+    "note": "2 cuillères à soupe"
+   },
+   {
+    "id": "concentre_tomate",
+    "qty": 0.02,
+    "note": "1 cuillère à soupe"
+   },
+   {
+    "id": "bouquet_garni",
+    "qty": 1
+   },
+   {
+    "id": "huile",
+    "qty": 0.03
+   },
+   {
+    "id": "beurre",
+    "qty": 0.02
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.5,
+    "note": "à chair ferme, type charlotte"
+   }
+  ],
+  "steps": [
+   "Sortir la viande du réfrigérateur 30 minutes avant. L'éponger avec du papier absorbant : une viande sèche colore mieux.",
+   "Dans la cocotte, faire chauffer 2 cuillères à soupe d'huile à feu vif. Faire dorer la viande en 3 fournées (pas plus d'une couche à la fois), 3 à 4 minutes par fournée en retournant les morceaux, jusqu'à ce qu'ils soient bien bruns sur toutes les faces. Réserver dans un plat.",
+   "Baisser à feu moyen. Faire revenir les lardons 3 minutes, puis ajouter les oignons et les carottes. Cuire 5 minutes en remuant, jusqu'à ce que les oignons soient translucides.",
+   "Remettre la viande et son jus. Saupoudrer de farine, mélanger et laisser cuire 2 minutes en remuant (la farine doit perdre son goût cru).",
+   "Ajouter le concentré de tomate et l'ail, puis verser tout le vin en grattant le fond avec une cuillère en bois pour décoller les sucs. Ajouter de l'eau juste à hauteur de la viande (environ 25 cl), le bouquet garni, 1 cuillère à café rase de sel et 6 tours de moulin à poivre.",
+   "Porter à ébullition, puis baisser à feu très doux : la sauce doit à peine frémir (une bulle de temps en temps). Couvrir et laisser mijoter 2 h 30, en remuant toutes les 30 minutes.",
+   "30 minutes avant la fin, faire sauter les champignons dans le beurre à feu vif 5 minutes, puis les ajouter dans la cocotte. Retirer le couvercle pour réduire la sauce.",
+   "Pendant ce temps, éplucher les pommes de terre, les couper en deux et les cuire 20 à 25 minutes à la vapeur (la pointe d'un couteau doit entrer sans résistance).",
+   "Vérifier la viande : elle doit se couper à la fourchette. Sinon, prolonger de 20 minutes. Retirer le bouquet garni, goûter et rectifier le sel."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "tip": "Préparé la veille, le bourguignon est encore meilleur. Les pommes de terre se réchauffent directement dans la sauce.",
+  "servings": 6
+ },
+ {
+  "id": "pot_au_feu",
+  "name": "Pot-au-feu",
+  "category": "PLAT",
+  "protein": "BOEUF",
+  "difficulty": "Facile",
+  "prepMinutes": 30,
+  "cookMinutes": 210,
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Grand faitout de 8 L",
+   "Écumoire"
+  ],
+  "ingredients": [
+   {
+    "id": "paleron",
+    "qty": 1.6,
+    "note": "mélange paleron et jarret, en 3 ou 4 gros morceaux"
+   },
+   {
+    "id": "os_moelle",
+    "qty": 0.5,
+    "note": "2 ou 3 os"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.6,
+    "note": "6 carottes coupées en deux"
+   },
+   {
+    "id": "poireau",
+    "qty": 0.6,
+    "note": "3 poireaux ficelés en botte"
+   },
+   {
+    "id": "navet",
+    "qty": 0.5,
+    "note": "4 navets coupés en deux"
+   },
+   {
+    "id": "celeri_rave",
+    "qty": 0.5,
+    "note": "un demi céleri en gros cubes"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15,
+    "note": "1 gros oignon piqué de 3 clous de girofle"
+   },
+   {
+    "id": "clou_girofle",
+    "qty": 1
+   },
+   {
+    "id": "bouquet_garni",
+    "qty": 1
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.2
+   },
+   {
+    "id": "moutarde",
+    "qty": 0.05,
+    "note": "pour servir"
+   }
+  ],
+  "steps": [
+   "Mettre la viande dans le faitout et couvrir largement d'eau froide (environ 4 L). Porter doucement à ébullition, à feu moyen, en 20 minutes.",
+   "Dès les premiers bouillons, retirer la mousse grise qui monte à la surface avec l'écumoire. Recommencer pendant 10 minutes, jusqu'à ce que le bouillon soit clair.",
+   "Ajouter l'oignon piqué de clous de girofle, le bouquet garni, 1 cuillère à soupe de gros sel et 10 grains de poivre. Baisser à feu doux : le bouillon doit frémir sans bouillir. Couvrir aux trois quarts et cuire 2 heures.",
+   "Ajouter les carottes, les navets, le céleri et les poireaux. Glisser les os à moelle enveloppés dans de la gaze ou du film alimentaire (pour garder la moelle). Poursuivre 1 heure.",
+   "Pendant ce temps, éplucher les pommes de terre et les cuire 25 minutes dans une casserole avec 1 L du bouillon prélevé dans le faitout.",
+   "Vérifier la cuisson : la viande doit être très tendre et se défaire à la fourchette.",
+   "Servir la viande tranchée avec les légumes, un peu de bouillon, du gros sel et la moutarde."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur : garder la viande et les légumes dans un peu de bouillon pour qu'ils ne sèchent pas. Le bouillon restant se congèle (base de soupe).",
+  "reheat": "Gamelle : viande en tranches, légumes et 4 cuillères à soupe de bouillon dans la boîte, couvercle posé sans le fermer. Micro-ondes 3 minutes en remuant à mi-parcours. Prévoir un petit pot de moutarde.",
+  "tip": "Le gras qui fige sur le bouillon froid s'enlève facilement à la cuillère : un bouillon plus léger pour la gamelle.",
+  "servings": 6
+ },
+ {
+  "id": "carbonade",
+  "name": "Carbonade flamande et pommes de terre",
+  "category": "PLAT",
+  "protein": "BOEUF",
+  "region": "Nord",
+  "difficulty": "Facile",
+  "prepMinutes": 25,
+  "cookMinutes": 180,
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Cocotte de 5 L"
+  ],
+  "ingredients": [
+   {
+    "id": "paleron",
+    "qty": 1.5,
+    "note": "en tranches épaisses de 2 cm, puis en gros morceaux"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.6,
+    "note": "5 oignons émincés finement"
+   },
+   {
+    "id": "biere_brune",
+    "qty": 0.75
+   },
+   {
+    "id": "pain_epices",
+    "qty": 0.1,
+    "note": "3 tranches tartinées de moutarde"
+   },
+   {
+    "id": "moutarde",
+    "qty": 0.03
+   },
+   {
+    "id": "cassonade",
+    "qty": 0.02,
+    "note": "1 cuillère à soupe"
+   },
+   {
+    "id": "vinaigre",
+    "qty": 0.015,
+    "note": "1 cuillère à soupe"
+   },
+   {
+    "id": "thym_laurier",
+    "qty": 1
+   },
+   {
+    "id": "beurre",
+    "qty": 0.04
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.5
+   }
+  ],
+  "steps": [
+   "Éponger la viande. Dans la cocotte, faire fondre 20 g de beurre à feu vif et dorer la viande en 3 fournées, 4 minutes chacune. Réserver.",
+   "Baisser à feu moyen, ajouter le reste du beurre et les oignons. Les faire fondre 15 minutes en remuant souvent, jusqu'à ce qu'ils soient dorés et fondants.",
+   "Ajouter la cassonade et le vinaigre, mélanger 1 minute pour caraméliser légèrement.",
+   "Remettre la viande, verser la bière, ajouter le thym, le laurier, 1 cuillère à café de sel et du poivre. Poser les tranches de pain d'épices côté moutarde vers le bas sur le dessus.",
+   "Porter à frémissement, couvrir et cuire à feu très doux 2 h 30, en remuant toutes les 30 minutes : le pain d'épices fond et épaissit la sauce.",
+   "40 minutes avant la fin, éplucher les pommes de terre, les couper en gros morceaux et les cuire 20 minutes à l'eau salée ou à la vapeur.",
+   "La viande est prête quand elle s'effiloche à la fourchette. Retirer le laurier et rectifier l'assaisonnement."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "servings": 6
+ },
+ {
+  "id": "hachis_parmentier",
+  "name": "Hachis Parmentier",
+  "category": "PLAT",
+  "protein": "BOEUF",
+  "difficulty": "Facile",
+  "prepMinutes": 30,
+  "cookMinutes": 35,
+  "equipment": [
+   "Grand plat à gratin (environ 30 × 22 cm)",
+   "Presse-purée ou fourchette"
+  ],
+  "ingredients": [
+   {
+    "id": "boeuf_hache",
+    "qty": 0.9,
+    "note": "15 % de matière grasse"
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.6,
+    "note": "à chair farineuse, type bintje"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.2,
+    "note": "2 oignons hachés"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.2,
+    "note": "2 carottes râpées finement"
+   },
+   {
+    "id": "ail",
+    "qty": 0.2,
+    "note": "2 gousses hachées"
+   },
+   {
+    "id": "concentre_tomate",
+    "qty": 0.03
+   },
+   {
+    "id": "lait",
+    "qty": 0.3,
+    "note": "chaud"
+   },
+   {
+    "id": "beurre",
+    "qty": 0.06
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.12
+   },
+   {
+    "id": "muscade",
+    "qty": 0.1
+   },
+   {
+    "id": "huile",
+    "qty": 0.02
+   }
+  ],
+  "steps": [
+   "Éplucher les pommes de terre, les couper en morceaux égaux et les mettre dans une grande casserole d'eau froide salée. Porter à ébullition et cuire 20 minutes, jusqu'à ce qu'elles s'écrasent facilement.",
+   "Pendant ce temps, dans une grande poêle, faire chauffer l'huile à feu moyen et faire revenir les oignons 5 minutes. Ajouter la carotte râpée et l'ail, cuire 3 minutes.",
+   "Monter à feu vif, ajouter la viande hachée et l'émietter à la spatule. Cuire 8 minutes jusqu'à ce qu'elle ne soit plus rose. Ajouter le concentré de tomate, 1 cuillère à café de sel, du poivre et 5 cl d'eau. Laisser réduire 3 minutes.",
+   "Préchauffer le four à 200 °C (chaleur tournante 180 °C).",
+   "Égoutter les pommes de terre et les écraser aussitôt avec 50 g de beurre. Incorporer le lait chaud petit à petit, puis saler et ajouter une pincée de muscade. La purée doit être souple mais se tenir.",
+   "Étaler la viande au fond du plat, couvrir de purée en lissant à la fourchette, parsemer de fromage et de quelques noisettes de beurre.",
+   "Enfourner 25 minutes, puis 3 minutes sous le gril pour bien dorer le dessus."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, dans le plat filmé ou en boîte hermétique, une fois refroidi. Se congèle 3 mois.",
+  "reheat": "Gamelle : découper une part nette à froid (elle se tient mieux), la mettre dans la boîte, couvercle entrouvert. Micro-ondes 2 min à 800 W, laisser reposer 1 minute, puis 30 secondes de plus si le centre est tiède.",
+  "servings": 6
+ },
+ {
+  "id": "petit_sale_lentilles",
+  "name": "Petit salé aux lentilles",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Auvergne",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 120,
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Cocotte de 5 L"
+  ],
+  "ingredients": [
+   {
+    "id": "poitrine_demi_sel",
+    "qty": 0.8,
+    "note": "en 6 tranches épaisses"
+   },
+   {
+    "id": "saucisse_fumee",
+    "qty": 0.5,
+    "note": "type Montbéliard"
+   },
+   {
+    "id": "lentilles",
+    "qty": 0.5,
+    "note": "lentilles vertes"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.4,
+    "note": "4 carottes en rondelles"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15,
+    "note": "1 oignon piqué de 2 clous de girofle"
+   },
+   {
+    "id": "clou_girofle",
+    "qty": 1
+   },
+   {
+    "id": "bouquet_garni",
+    "qty": 1
+   }
+  ],
+  "steps": [
+   "Dessaler la poitrine : la mettre dans la cocotte, couvrir d'eau froide, porter à ébullition et laisser bouillir 5 minutes. Jeter l'eau.",
+   "Recouvrir la poitrine de 2 L d'eau froide, ajouter l'oignon piqué et le bouquet garni. Porter à frémissement et cuire 1 heure à couvert, à feu doux. Ne pas saler.",
+   "Rincer les lentilles à l'eau froide dans une passoire. Les ajouter dans la cocotte avec les carottes et les saucisses piquées 3 fois à la fourchette (pour qu'elles n'éclatent pas).",
+   "Cuire encore 40 à 45 minutes à petit frémissement : les lentilles doivent être tendres mais rester entières. Ajouter un peu d'eau chaude si elles boivent trop.",
+   "Goûter seulement maintenant et saler si besoin (la poitrine sale déjà). Poivrer. Retirer l'oignon et le bouquet garni."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : lentilles, une tranche de poitrine et une demi-saucisse en rondelles. Ajouter 2 cuillères à soupe d'eau (les lentilles épaississent au froid). Micro-ondes 2 min 30, remuer, puis 1 min.",
+  "servings": 6
+ },
+ {
+  "id": "potee_chou",
+  "name": "Potée au chou",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Auvergne",
+  "difficulty": "Facile",
+  "prepMinutes": 25,
+  "cookMinutes": 150,
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Grand faitout de 8 L"
+  ],
+  "ingredients": [
+   {
+    "id": "palette_fumee",
+    "qty": 1.0,
+    "note": "une palette entière"
+   },
+   {
+    "id": "saucisse_fumee",
+    "qty": 0.5
+   },
+   {
+    "id": "lardons",
+    "qty": 0.15
+   },
+   {
+    "id": "chou_vert",
+    "qty": 1,
+    "note": "un chou frisé, en 8 quartiers"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.5,
+    "note": "5 carottes coupées en deux"
+   },
+   {
+    "id": "navet",
+    "qty": 0.4,
+    "note": "3 navets en quartiers"
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.0,
+    "note": "en gros morceaux"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15
+   },
+   {
+    "id": "bouquet_garni",
+    "qty": 1
+   }
+  ],
+  "steps": [
+   "Mettre la palette dans le faitout, couvrir d'eau froide, porter à ébullition et cuire 5 minutes pour la dessaler. Jeter l'eau.",
+   "Faire bouillir une grande casserole d'eau. Y plonger les quartiers de chou 8 minutes (ils seront plus digestes), puis les égoutter.",
+   "Remettre la palette dans le faitout avec les lardons, l'oignon et le bouquet garni. Couvrir de 3 L d'eau froide, porter à frémissement et cuire 1 heure à couvert.",
+   "Ajouter le chou, les carottes et les navets. Cuire 45 minutes à petit feu.",
+   "Ajouter les pommes de terre et les saucisses piquées à la fourchette. Cuire 30 minutes de plus.",
+   "Goûter le bouillon et saler seulement si nécessaire, poivrer. Trancher la palette pour servir."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : viandes en tranches, légumes et 4 cuillères à soupe de bouillon dans la boîte. Micro-ondes 3 minutes, remuer à mi-parcours.",
+  "servings": 6
+ },
+ {
+  "id": "chou_farci",
+  "name": "Chou farci",
+  "category": "PLAT",
+  "protein": "PORC",
+  "difficulty": "Moyen",
+  "prepMinutes": 45,
+  "cookMinutes": 90,
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Cocotte de 5 L",
+   "Grande casserole pour blanchir le chou",
+   "Ficelle de cuisine"
+  ],
+  "ingredients": [
+   {
+    "id": "chou_vert",
+    "qty": 1,
+    "note": "un beau chou frisé"
+   },
+   {
+    "id": "chair_saucisse",
+    "qty": 0.8
+   },
+   {
+    "id": "boeuf_hache",
+    "qty": 0.3
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15,
+    "note": "haché"
+   },
+   {
+    "id": "ail",
+    "qty": 0.2,
+    "note": "2 gousses hachées"
+   },
+   {
+    "id": "persil",
+    "qty": 0.5,
+    "note": "haché"
+   },
+   {
+    "id": "oeuf",
+    "qty": 1
+   },
+   {
+    "id": "pain",
+    "qty": 0.5,
+    "note": "une demi-baguette rassie trempée dans le lait"
+   },
+   {
+    "id": "lait",
+    "qty": 0.1
+   },
+   {
+    "id": "carotte",
+    "qty": 0.3,
+    "note": "en rondelles"
+   },
+   {
+    "id": "lardons",
+    "qty": 0.1
+   },
+   {
+    "id": "bouillon",
+    "qty": 1
+   },
+   {
+    "id": "riz",
+    "qty": 0.3,
+    "note": "pour servir"
+   }
+  ],
+  "steps": [
+   "Retirer le trognon du chou en creusant en cône avec un couteau. Plonger le chou entier 10 minutes dans une grande casserole d'eau bouillante salée, puis le passer sous l'eau froide.",
+   "Détacher délicatement 12 grandes feuilles. Retirer la grosse côte de chaque feuille avec un couteau (sans couper la feuille en deux). Hacher grossièrement le cœur restant.",
+   "Farce : essorer le pain trempé, puis mélanger à la main la chair à saucisse, le bœuf, l'oignon, l'ail, le persil, l'œuf, le pain, 1 cuillère à café de sel et du poivre.",
+   "Façonner 6 boules de farce. Envelopper chaque boule dans 2 feuilles de chou superposées, puis ficeler en croix.",
+   "Dans la cocotte, faire revenir les lardons et les carottes 5 minutes à feu moyen. Ajouter le chou haché, poser les choux farcis dessus. Verser 50 cl d'eau avec le cube de bouillon émietté.",
+   "Couvrir et cuire 1 h 15 à feu doux (ou au four à 180 °C), en arrosant 2 ou 3 fois avec le jus.",
+   "Cuire le riz 15 minutes dans l'eau salée. Retirer les ficelles avant de servir avec le jus de cuisson."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : 1 chou farci, du riz et 3 cuillères à soupe de jus. Couvercle entrouvert, micro-ondes 3 minutes. Vérifier que le centre de la farce est brûlant.",
+  "servings": 6
+ },
+ {
+  "id": "cassoulet",
+  "name": "Cassoulet maison",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Languedoc",
+  "difficulty": "Moyen",
+  "prepMinutes": 40,
+  "cookMinutes": 180,
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Saladier pour le trempage (la veille)",
+   "Cocotte de 5 L",
+   "Grand plat creux allant au four"
+  ],
+  "ingredients": [
+   {
+    "id": "haricots_blancs",
+    "qty": 0.6,
+    "note": "trempés 12 heures dans l'eau froide"
+   },
+   {
+    "id": "saucisse_toulouse",
+    "qty": 0.6
+   },
+   {
+    "id": "poitrine_demi_sel",
+    "qty": 0.4,
+    "note": "en gros dés"
+   },
+   {
+    "id": "echine_porc",
+    "qty": 0.5,
+    "note": "en morceaux de 4 cm"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15
+   },
+   {
+    "id": "carotte",
+    "qty": 0.2
+   },
+   {
+    "id": "ail",
+    "qty": 0.5,
+    "note": "4 gousses"
+   },
+   {
+    "id": "tomates_concassees",
+    "qty": 0.4
+   },
+   {
+    "id": "graisse_canard",
+    "qty": 0.05
+   },
+   {
+    "id": "bouquet_garni",
+    "qty": 1
+   },
+   {
+    "id": "chapelure",
+    "qty": 0.04
+   }
+  ],
+  "steps": [
+   "La veille, mettre les haricots à tremper dans un grand volume d'eau froide.",
+   "Égoutter les haricots, les couvrir d'eau froide dans la cocotte avec la poitrine, l'oignon, la carotte, 2 gousses d'ail et le bouquet garni. Porter à ébullition, écumer, puis cuire 1 heure à petit feu, à couvert. Ne pas saler.",
+   "Pendant ce temps, dans une poêle, faire dorer l'échine dans la graisse de canard 8 minutes, puis les saucisses 5 minutes. Ajouter les tomates et 2 gousses d'ail hachées, cuire 5 minutes.",
+   "Préchauffer le four à 160 °C.",
+   "Retirer le bouquet garni, la carotte et l'oignon des haricots. Saler (1 cuillère à café) et poivrer.",
+   "Dans le plat, alterner haricots et viandes (couper les saucisses en tronçons). Verser du jus de cuisson des haricots juste à hauteur. Parsemer de chapelure.",
+   "Enfourner 1 h 30. Toutes les 30 minutes, enfoncer la croûte qui se forme avec le dos d'une cuillère et ajouter un peu de jus si le plat se dessèche."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : ajouter 3 cuillères à soupe d'eau (les haricots absorbent le jus en refroidissant). Couvercle entrouvert, micro-ondes 3 minutes en remuant à mi-parcours.",
+  "tip": "Le cassoulet est meilleur réchauffé : on peut le préparer le dimanche.",
+  "servings": 6
+ },
+ {
+  "id": "saute_porc_cidre",
+  "name": "Sauté de porc au cidre et aux pommes, riz",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Normandie",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 75,
+  "months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Cocotte de 4 L",
+   "Poêle"
+  ],
+  "ingredients": [
+   {
+    "id": "porc_saute",
+    "qty": 1.3,
+    "note": "épaule en cubes de 4 cm"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.2
+   },
+   {
+    "id": "cidre",
+    "qty": 0.5
+   },
+   {
+    "id": "pomme",
+    "qty": 0.6,
+    "note": "4 pommes en quartiers"
+   },
+   {
+    "id": "creme",
+    "qty": 0.15
+   },
+   {
+    "id": "moutarde",
+    "qty": 0.02
+   },
+   {
+    "id": "farine",
+    "qty": 0.02
+   },
+   {
+    "id": "beurre",
+    "qty": 0.04
+   },
+   {
+    "id": "thym_laurier",
+    "qty": 1
+   },
+   {
+    "id": "riz",
+    "qty": 0.45
+   }
+  ],
+  "steps": [
+   "Éponger la viande. Dans la cocotte, faire fondre 20 g de beurre à feu vif et dorer le porc en 2 fournées, 5 minutes chacune. Réserver.",
+   "Baisser le feu, faire fondre les oignons émincés 5 minutes. Remettre la viande, saupoudrer de farine et mélanger 1 minute.",
+   "Verser le cidre, ajouter thym, laurier, 1 cuillère à café de sel et du poivre. Porter à frémissement, couvrir et cuire 50 minutes à feu doux.",
+   "Dans la poêle, dorer les quartiers de pomme dans 20 g de beurre, 3 minutes par face. Les ajouter à la cocotte avec la crème mélangée à la moutarde. Cuire 10 minutes à découvert.",
+   "Cuire le riz 12 à 15 minutes dans l'eau bouillante salée, égoutter."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "servings": 6
+ },
+ {
+  "id": "blanquette_poulet",
+  "name": "Blanquette de poulet à l'ancienne, riz",
+  "category": "PLAT",
+  "protein": "VOLAILLE",
+  "difficulty": "Moyen",
+  "prepMinutes": 25,
+  "cookMinutes": 70,
+  "equipment": [
+   "Cocotte de 5 L",
+   "Fouet",
+   "Passoire"
+  ],
+  "ingredients": [
+   {
+    "id": "haut_cuisse_poulet",
+    "qty": 1.5,
+    "note": "désossés, sans peau, coupés en deux"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.4,
+    "note": "en tronçons de 3 cm"
+   },
+   {
+    "id": "poireau",
+    "qty": 0.2,
+    "note": "le vert d'un poireau ficelé"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15,
+    "note": "piqué d'un clou de girofle"
+   },
+   {
+    "id": "clou_girofle",
+    "qty": 1
+   },
+   {
+    "id": "champignon",
+    "qty": 0.3,
+    "note": "émincés"
+   },
+   {
+    "id": "beurre",
+    "qty": 0.05
+   },
+   {
+    "id": "farine",
+    "qty": 0.05
+   },
+   {
+    "id": "creme",
+    "qty": 0.2
+   },
+   {
+    "id": "oeuf",
+    "qty": 1,
+    "note": "le jaune seulement"
+   },
+   {
+    "id": "citron",
+    "qty": 1,
+    "note": "le jus"
+   },
+   {
+    "id": "bouillon",
+    "qty": 1
+   },
+   {
+    "id": "bouquet_garni",
+    "qty": 1
+   },
+   {
+    "id": "riz",
+    "qty": 0.45
+   }
+  ],
+  "steps": [
+   "Mettre le poulet dans la cocotte, couvrir de 1,5 L d'eau froide avec le cube de bouillon. Porter à ébullition et écumer la mousse pendant 5 minutes.",
+   "Ajouter les carottes, le vert de poireau, l'oignon piqué et le bouquet garni. Cuire 40 minutes à frémissement, à couvert.",
+   "Égoutter dans une passoire posée sur un saladier pour garder le bouillon. Réserver poulet et carottes (jeter oignon, poireau et bouquet garni).",
+   "Dans la cocotte, faire fondre 40 g de beurre à feu moyen, ajouter la farine et fouetter 2 minutes sans laisser colorer (le roux doit rester blond).",
+   "Verser 75 cl de bouillon chaud petit à petit en fouettant sans arrêt. Cuire 10 minutes à feu doux : la sauce doit napper la cuillère.",
+   "Pendant ce temps, faire revenir les champignons 5 minutes dans le reste du beurre.",
+   "Mélanger la crème avec le jaune d'œuf et le jus de citron. Hors du feu, verser dans la sauce en fouettant. Remettre poulet, carottes et champignons, réchauffer 5 minutes à feu très doux sans faire bouillir (le jaune cuirait en grumeaux). Saler, poivrer.",
+   "Cuire le riz 12 à 15 minutes dans l'eau bouillante salée."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Ne se congèle pas bien (la sauce tranche).",
+  "reheat": "Gamelle : réchauffer à puissance moyenne (600 W) pour que la sauce ne tranche pas : 2 minutes, remuer, puis 1 min 30. Ajouter 1 cuillère à soupe d'eau si la sauce a épaissi.",
+  "servings": 6
+ },
+ {
+  "id": "coq_au_vin",
+  "name": "Poulet au vin et aux lardons, pâtes fraîches",
+  "category": "PLAT",
+  "protein": "VOLAILLE",
+  "region": "Bourgogne",
+  "difficulty": "Moyen",
+  "prepMinutes": 25,
+  "cookMinutes": 75,
+  "months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Cocotte de 5 L"
+  ],
+  "ingredients": [
+   {
+    "id": "cuisse_poulet",
+    "qty": 1.8,
+    "note": "6 cuisses entières, séparées en haut et bas"
+   },
+   {
+    "id": "lardons",
+    "qty": 0.2
+   },
+   {
+    "id": "vin_rouge",
+    "qty": 0.75
+   },
+   {
+    "id": "champignon",
+    "qty": 0.3
+   },
+   {
+    "id": "oignon",
+    "qty": 0.2
+   },
+   {
+    "id": "carotte",
+    "qty": 0.3
+   },
+   {
+    "id": "ail",
+    "qty": 0.3
+   },
+   {
+    "id": "farine",
+    "qty": 0.03
+   },
+   {
+    "id": "bouquet_garni",
+    "qty": 1
+   },
+   {
+    "id": "huile",
+    "qty": 0.02
+   },
+   {
+    "id": "pates",
+    "qty": 0.5
+   }
+  ],
+  "steps": [
+   "Saler et poivrer les morceaux de poulet. Dans la cocotte, dorer côté peau à feu vif dans l'huile, 6 minutes, puis 3 minutes de l'autre côté. Réserver et jeter la moitié du gras.",
+   "Faire revenir les lardons, les oignons émincés et les carottes en rondelles 5 minutes à feu moyen.",
+   "Remettre le poulet, saupoudrer de farine et mélanger 2 minutes. Verser le vin, ajouter l'ail écrasé et le bouquet garni. Porter à ébullition 2 minutes.",
+   "Couvrir et cuire 50 minutes à feu doux. Ajouter les champignons coupés en quatre et cuire 15 minutes à découvert pour réduire la sauce.",
+   "Cuire les pâtes selon le paquet dans l'eau bouillante salée, égoutter."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "servings": 6
+ },
+ {
+  "id": "poulet_roti",
+  "name": "Poulet rôti, pommes de terre et carottes",
+  "category": "PLAT",
+  "protein": "VOLAILLE",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 80,
+  "equipment": [
+   "Grand plat à rôtir",
+   "Pinceau ou cuillère pour arroser"
+  ],
+  "ingredients": [
+   {
+    "id": "poulet_entier",
+    "qty": 1,
+    "note": "un poulet fermier d'environ 1,8 kg"
+   },
+   {
+    "id": "cuisse_poulet",
+    "qty": 0.6,
+    "note": "2 cuisses en plus pour avoir 6 belles parts"
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.5,
+    "note": "en quartiers"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.5,
+    "note": "en bâtonnets"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15,
+    "note": "en quartiers"
+   },
+   {
+    "id": "ail",
+    "qty": 0.5,
+    "note": "une demi-tête, gousses non pelées"
+   },
+   {
+    "id": "beurre",
+    "qty": 0.04,
+    "note": "mou"
+   },
+   {
+    "id": "huile_olive",
+    "qty": 0.03
+   },
+   {
+    "id": "herbes_provence",
+    "qty": 1
+   }
+  ],
+  "steps": [
+   "Sortir le poulet du réfrigérateur 30 minutes avant. Préchauffer le four à 200 °C (chaleur tournante 180 °C).",
+   "Mélanger dans le plat les pommes de terre, carottes, oignons et gousses d'ail avec l'huile, les herbes, 1 cuillère à café de sel et du poivre.",
+   "Badigeonner le poulet et les cuisses de beurre mou, saler l'intérieur et l'extérieur, poivrer. Les poser sur les légumes, poulet sur le côté.",
+   "Enfourner 25 minutes, retourner le poulet sur l'autre côté, arroser avec le jus et cuire 25 minutes. Le remettre sur le dos, arroser et cuire encore 30 minutes.",
+   "Vérifier la cuisson : en piquant la cuisse, le jus doit être clair, sans trace rosée. Laisser reposer 10 minutes sous une feuille de papier aluminium avant de découper."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur : découper le poulet le soir même et le ranger avec les légumes et le jus.",
+  "reheat": "Gamelle : morceaux de poulet, légumes et 2 cuillères à soupe de jus. Couvercle entrouvert, micro-ondes 2 min 30 à 800 W. Le jus évite que le blanc dessèche.",
+  "tip": "Garder la carcasse au congélateur pour un bouillon maison.",
+  "servings": 6
+ },
+ {
+  "id": "poulet_basquaise",
+  "name": "Poulet basquaise et riz",
+  "category": "PLAT",
+  "protein": "VOLAILLE",
+  "region": "Pays basque",
+  "difficulty": "Facile",
+  "prepMinutes": 25,
+  "cookMinutes": 55,
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "equipment": [
+   "Cocotte de 5 L"
+  ],
+  "ingredients": [
+   {
+    "id": "cuisse_poulet",
+    "qty": 1.8,
+    "note": "6 cuisses"
+   },
+   {
+    "id": "poivron",
+    "qty": 0.8,
+    "note": "2 rouges et 2 verts en lanières"
+   },
+   {
+    "id": "tomate",
+    "qty": 0.8,
+    "note": "pelées et concassées"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.2
+   },
+   {
+    "id": "ail",
+    "qty": 0.3
+   },
+   {
+    "id": "vin_blanc",
+    "qty": 0.1
+   },
+   {
+    "id": "piment_espelette",
+    "qty": 1
+   },
+   {
+    "id": "huile_olive",
+    "qty": 0.04
+   },
+   {
+    "id": "riz",
+    "qty": 0.45
+   }
+  ],
+  "steps": [
+   "Saler les cuisses et les dorer dans la cocotte avec 2 cuillères à soupe d'huile, 5 minutes par face à feu vif. Réserver.",
+   "Dans la même cocotte, faire revenir oignons émincés et poivrons 10 minutes à feu moyen, jusqu'à ce qu'ils ramollissent.",
+   "Ajouter l'ail haché, les tomates, le vin blanc et une bonne pincée de piment d'Espelette. Mélanger.",
+   "Remettre le poulet, couvrir et mijoter 40 minutes à feu doux. Retirer le couvercle les 10 dernières minutes si la sauce est trop liquide.",
+   "Cuire le riz 12 à 15 minutes dans l'eau bouillante salée."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "servings": 6
+ },
+ {
+  "id": "dinde_haricots",
+  "name": "Sauté de dinde à la crème et haricots verts",
+  "category": "PLAT",
+  "protein": "VOLAILLE",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 35,
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "equipment": [
+   "Sauteuse ou grande poêle",
+   "Casserole"
+  ],
+  "ingredients": [
+   {
+    "id": "dinde",
+    "qty": 1.2,
+    "note": "en cubes de 3 cm"
+   },
+   {
+    "id": "haricot_vert",
+    "qty": 0.8,
+    "note": "équeutés"
+   },
+   {
+    "id": "echalote",
+    "qty": 0.1,
+    "note": "hachées"
+   },
+   {
+    "id": "creme",
+    "qty": 0.25
+   },
+   {
+    "id": "moutarde",
+    "qty": 0.03
+   },
+   {
+    "id": "vin_blanc",
+    "qty": 0.1
+   },
+   {
+    "id": "huile",
+    "qty": 0.02
+   },
+   {
+    "id": "beurre",
+    "qty": 0.02
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.0
+   }
+  ],
+  "steps": [
+   "Cuire les pommes de terre en morceaux 20 minutes à l'eau salée. Dans une autre casserole, cuire les haricots verts 8 minutes à l'eau bouillante salée, puis les passer sous l'eau froide (ils restent verts).",
+   "Dans la sauteuse, dorer la dinde à feu vif dans l'huile, 6 minutes, en 2 fournées. Saler, poivrer, réserver.",
+   "Faire fondre les échalotes dans le beurre 2 minutes, verser le vin blanc et laisser réduire de moitié (2 minutes).",
+   "Ajouter la crème et la moutarde, remettre la dinde, cuire 5 minutes à feu doux. Ajouter les haricots verts 2 minutes pour les réchauffer."
+  ],
+  "storage": "Jusqu'à 2 jours au réfrigérateur, en boîte hermétique.",
+  "reheat": "Gamelle : micro-ondes 2 minutes à 800 W, remuer, puis 30 secondes. La sauce à la crème garde la dinde moelleuse.",
+  "servings": 6
+ },
+ {
+  "id": "paupiettes",
+  "name": "Paupiettes de veau aux champignons, purée",
+  "category": "PLAT",
+  "protein": "VEAU",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 60,
+  "equipment": [
+   "Cocotte de 4 L",
+   "Grande casserole",
+   "Presse-purée"
+  ],
+  "ingredients": [
+   {
+    "id": "paupiette_veau",
+    "qty": 1.0,
+    "note": "6 paupiettes"
+   },
+   {
+    "id": "champignon",
+    "qty": 0.4,
+    "note": "émincés"
+   },
+   {
+    "id": "echalote",
+    "qty": 0.1
+   },
+   {
+    "id": "vin_blanc",
+    "qty": 0.15
+   },
+   {
+    "id": "concentre_tomate",
+    "qty": 0.02
+   },
+   {
+    "id": "creme",
+    "qty": 0.1
+   },
+   {
+    "id": "beurre",
+    "qty": 0.08
+   },
+   {
+    "id": "thym_laurier",
+    "qty": 1
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.5
+   },
+   {
+    "id": "lait",
+    "qty": 0.3
+   }
+  ],
+  "steps": [
+   "Dans la cocotte, dorer les paupiettes dans 20 g de beurre à feu moyen, 8 minutes en les tournant pour colorer toutes les faces.",
+   "Ajouter les échalotes hachées 2 minutes, puis le vin blanc, le concentré de tomate, 20 cl d'eau, le thym et le laurier. Saler légèrement, poivrer.",
+   "Couvrir et cuire 40 minutes à feu doux, en retournant les paupiettes à mi-cuisson.",
+   "Ajouter les champignons et la crème, cuire 15 minutes à découvert.",
+   "Pendant ce temps, cuire les pommes de terre épluchées 20 minutes à l'eau salée, les écraser avec 50 g de beurre et le lait chaud.",
+   "Retirer la ficelle des paupiettes avant de servir."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : 1 paupiette coupée en deux, purée et sauce. Couvercle entrouvert, micro-ondes 3 minutes en remuant la purée à mi-parcours.",
+  "servings": 6
+ },
+ {
+  "id": "lapin_moutarde",
+  "name": "Lapin à la moutarde, tagliatelles",
+  "category": "PLAT",
+  "protein": "LAPIN",
+  "difficulty": "Moyen",
+  "prepMinutes": 20,
+  "cookMinutes": 70,
+  "equipment": [
+   "Cocotte de 5 L"
+  ],
+  "ingredients": [
+   {
+    "id": "lapin",
+    "qty": 1.6,
+    "note": "un gros lapin découpé en 8 morceaux"
+   },
+   {
+    "id": "moutarde",
+    "qty": 0.1,
+    "note": "moutarde forte"
+   },
+   {
+    "id": "echalote",
+    "qty": 0.1
+   },
+   {
+    "id": "lardons",
+    "qty": 0.1
+   },
+   {
+    "id": "vin_blanc",
+    "qty": 0.2
+   },
+   {
+    "id": "creme",
+    "qty": 0.2
+   },
+   {
+    "id": "thym_laurier",
+    "qty": 1
+   },
+   {
+    "id": "huile",
+    "qty": 0.02
+   },
+   {
+    "id": "beurre",
+    "qty": 0.02
+   },
+   {
+    "id": "pates",
+    "qty": 0.5,
+    "note": "tagliatelles"
+   }
+  ],
+  "steps": [
+   "Badigeonner les morceaux de lapin avec les deux tiers de la moutarde (au pinceau ou au dos d'une cuillère). Saler et poivrer.",
+   "Dans la cocotte, dorer le lapin dans l'huile et le beurre à feu moyen, 4 minutes par face. Réserver.",
+   "Faire revenir les échalotes hachées et les lardons 3 minutes, déglacer au vin blanc en grattant le fond.",
+   "Remettre le lapin avec le thym, le laurier et 10 cl d'eau. Couvrir et cuire 50 minutes à feu doux, en retournant les morceaux à mi-cuisson.",
+   "Mélanger la crème avec le reste de moutarde, verser sur le lapin et cuire 10 minutes à découvert.",
+   "Cuire les tagliatelles selon le paquet."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "tip": "Pour la gamelle, désosser les morceaux le soir même : c'est plus pratique à manger au travail.",
+  "servings": 6
+ },
+ {
+  "id": "navarin_agneau",
+  "name": "Navarin d'agneau printanier",
+  "category": "PLAT",
+  "protein": "AGNEAU",
+  "difficulty": "Moyen",
+  "prepMinutes": 30,
+  "cookMinutes": 100,
+  "months": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "equipment": [
+   "Cocotte de 5 L"
+  ],
+  "ingredients": [
+   {
+    "id": "epaule_agneau",
+    "qty": 1.4,
+    "note": "en morceaux de 5 cm"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.4
+   },
+   {
+    "id": "navet",
+    "qty": 0.3,
+    "note": "navets nouveaux"
+   },
+   {
+    "id": "petits_pois",
+    "qty": 0.5,
+    "note": "écossés"
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 0.8,
+    "note": "grenailles"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15
+   },
+   {
+    "id": "ail",
+    "qty": 0.3
+   },
+   {
+    "id": "tomates_concassees",
+    "qty": 0.2
+   },
+   {
+    "id": "farine",
+    "qty": 0.02
+   },
+   {
+    "id": "bouquet_garni",
+    "qty": 1
+   },
+   {
+    "id": "huile",
+    "qty": 0.02
+   }
+  ],
+  "steps": [
+   "Dorer l'agneau dans l'huile à feu vif en 2 fournées, 5 minutes chacune. Retirer l'excès de gras.",
+   "Ajouter les oignons émincés 3 minutes, saupoudrer de farine, mélanger 1 minute.",
+   "Ajouter tomates, ail, bouquet garni, 50 cl d'eau, 1 cuillère à café de sel et du poivre. Couvrir et cuire 1 heure à feu doux.",
+   "Ajouter carottes, navets et pommes de terre. Cuire 25 minutes.",
+   "Ajouter les petits pois et cuire 10 minutes à découvert."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : retirer le gras figé en surface avant de remplir la boîte. Micro-ondes 2 min 30, remuer, puis 1 min.",
+  "servings": 6
+ },
+ {
+  "id": "porc_petits_pois",
+  "name": "Sauté de porc aux petits pois et carottes",
+  "category": "PLAT",
+  "protein": "PORC",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 60,
+  "months": [
+   5,
+   6,
+   7
+  ],
+  "equipment": [
+   "Cocotte de 4 L"
+  ],
+  "ingredients": [
+   {
+    "id": "porc_saute",
+    "qty": 1.3
+   },
+   {
+    "id": "petits_pois",
+    "qty": 0.8,
+    "note": "écossés"
+   },
+   {
+    "id": "carotte",
+    "qty": 0.4
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15
+   },
+   {
+    "id": "lardons",
+    "qty": 0.1
+   },
+   {
+    "id": "laitue",
+    "qty": 0.5,
+    "note": "quelques feuilles émincées"
+   },
+   {
+    "id": "bouillon",
+    "qty": 1
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 0.8
+   }
+  ],
+  "steps": [
+   "Dorer la viande en cubes avec les lardons et l'oignon dans la cocotte, 8 minutes à feu vif.",
+   "Ajouter carottes en rondelles et pommes de terre en dés, puis 40 cl d'eau avec le bouillon. Couvrir et cuire 35 minutes à feu doux.",
+   "Ajouter les petits pois et la laitue, cuire 15 minutes. Rectifier l'assaisonnement."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "servings": 6
+ },
+ {
+  "id": "porc_marengo",
+  "name": "Sauté de porc Marengo, pâtes",
+  "category": "PLAT",
+  "protein": "PORC",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 70,
+  "equipment": [
+   "Cocotte de 4 L"
+  ],
+  "ingredients": [
+   {
+    "id": "porc_saute",
+    "qty": 1.3,
+    "note": "épaule en cubes"
+   },
+   {
+    "id": "tomates_concassees",
+    "qty": 0.8,
+    "note": "2 boîtes"
+   },
+   {
+    "id": "champignon",
+    "qty": 0.3
+   },
+   {
+    "id": "oignon",
+    "qty": 0.2
+   },
+   {
+    "id": "ail",
+    "qty": 0.3
+   },
+   {
+    "id": "vin_blanc",
+    "qty": 0.15
+   },
+   {
+    "id": "farine",
+    "qty": 0.02
+   },
+   {
+    "id": "herbes_provence",
+    "qty": 1
+   },
+   {
+    "id": "huile_olive",
+    "qty": 0.03
+   },
+   {
+    "id": "pates",
+    "qty": 0.5
+   }
+  ],
+  "steps": [
+   "Dorer le porc dans l'huile à feu vif en 2 fournées. Ajouter les oignons émincés 3 minutes.",
+   "Saupoudrer de farine, mélanger, puis verser le vin blanc. Ajouter tomates, ail haché, herbes, 1 cuillère à café de sel et du poivre.",
+   "Couvrir et mijoter 50 minutes à feu doux. Ajouter les champignons et cuire 15 minutes à découvert.",
+   "Cuire les pâtes selon le paquet."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "servings": 6
+ },
+ {
+  "id": "roti_porc_dauphinois",
+  "name": "Rôti de porc et gratin dauphinois",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Dauphiné",
+  "difficulty": "Moyen",
+  "prepMinutes": 30,
+  "cookMinutes": 90,
+  "equipment": [
+   "Plat à rôtir",
+   "Plat à gratin",
+   "Grande casserole"
+  ],
+  "ingredients": [
+   {
+    "id": "echine_porc",
+    "qty": 1.2,
+    "note": "rôti ficelé"
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.5,
+    "note": "à chair ferme, en rondelles de 3 mm"
+   },
+   {
+    "id": "lait",
+    "qty": 0.6
+   },
+   {
+    "id": "creme",
+    "qty": 0.3
+   },
+   {
+    "id": "ail",
+    "qty": 0.3
+   },
+   {
+    "id": "beurre",
+    "qty": 0.03
+   },
+   {
+    "id": "muscade",
+    "qty": 0.1
+   },
+   {
+    "id": "thym_laurier",
+    "qty": 1
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 180 °C. Éplucher les pommes de terre et les couper en rondelles fines, sans les laver (l'amidon lie le gratin).",
+   "Dans une casserole, porter le lait à frémissement avec 2 gousses d'ail écrasées, 1 cuillère à café de sel, du poivre et de la muscade. Ajouter les pommes de terre et cuire 10 minutes en remuant délicatement.",
+   "Beurrer le plat à gratin, y verser les pommes de terre et leur lait, napper de crème.",
+   "Frotter le rôti de sel et poivre, le poser dans le plat à rôtir avec 1 gousse d'ail, thym, laurier et 10 cl d'eau.",
+   "Enfourner les deux plats ensemble pour 1 h 15. Arroser le rôti toutes les 20 minutes. Le gratin est cuit quand la pointe d'un couteau traverse sans résistance et que le dessus est doré.",
+   "Laisser reposer le rôti 10 minutes avant de le trancher."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur. Trancher le rôti et le garder dans son jus.",
+  "reheat": "Gamelle : 2 tranches de rôti avec 2 cuillères à soupe de jus et une part de gratin. Couvercle entrouvert, micro-ondes 2 min 30 à 800 W.",
+  "servings": 6
+ },
+ {
+  "id": "diots_polenta",
+  "name": "Diots au vin blanc et polenta",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Savoie",
+  "difficulty": "Facile",
+  "prepMinutes": 15,
+  "cookMinutes": 50,
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Cocotte de 4 L",
+   "Casserole"
+  ],
+  "ingredients": [
+   {
+    "id": "diots",
+    "qty": 1.0,
+    "note": "12 diots"
+   },
+   {
+    "id": "oignon",
+    "qty": 0.3,
+    "note": "3 oignons émincés"
+   },
+   {
+    "id": "vin_blanc",
+    "qty": 0.4
+   },
+   {
+    "id": "thym_laurier",
+    "qty": 1
+   },
+   {
+    "id": "beurre",
+    "qty": 0.04
+   },
+   {
+    "id": "polenta",
+    "qty": 0.3
+   },
+   {
+    "id": "lait",
+    "qty": 0.5
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.08
+   }
+  ],
+  "steps": [
+   "Piquer les diots à la fourchette. Les dorer dans la cocotte avec 20 g de beurre, 8 minutes à feu moyen. Réserver.",
+   "Faire fondre les oignons 8 minutes dans la cocotte. Remettre les diots, verser le vin blanc, ajouter thym et laurier. Couvrir et cuire 35 minutes à feu doux.",
+   "Polenta : porter 1 L d'eau et le lait à ébullition avec 1 cuillère à café de sel. Verser la polenta en pluie en fouettant. Cuire selon le paquet (souvent 5 minutes) en remuant, puis ajouter le fromage et le reste de beurre."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : la polenta durcit au froid, c'est normal. Ajouter 3 cuillères à soupe d'eau ou de lait, micro-ondes 2 minutes, écraser à la fourchette, puis 1 minute de plus.",
+  "servings": 6
+ },
+ {
+  "id": "endives_jambon",
+  "name": "Endives au jambon gratinées",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Nord",
+  "difficulty": "Facile",
+  "prepMinutes": 25,
+  "cookMinutes": 50,
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Grande poêle avec couvercle",
+   "Plat à gratin",
+   "Fouet"
+  ],
+  "ingredients": [
+   {
+    "id": "endive",
+    "qty": 1.2,
+    "note": "12 endives moyennes"
+   },
+   {
+    "id": "jambon",
+    "qty": 0.48,
+    "note": "12 tranches"
+   },
+   {
+    "id": "beurre",
+    "qty": 0.07
+   },
+   {
+    "id": "farine",
+    "qty": 0.06
+   },
+   {
+    "id": "lait",
+    "qty": 0.8
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.15
+   },
+   {
+    "id": "muscade",
+    "qty": 0.1
+   },
+   {
+    "id": "sucre",
+    "qty": 0.005,
+    "note": "1 pincée"
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 0.8,
+    "note": "pour accompagner"
+   }
+  ],
+  "steps": [
+   "Retirer les feuilles abîmées des endives et creuser un petit cône à la base (c'est là que se trouve l'amertume).",
+   "Dans la poêle, faire fondre 10 g de beurre, poser les endives, saupoudrer d'une pincée de sucre et de sel. Couvrir et cuire 20 minutes à feu doux en les retournant à mi-cuisson.",
+   "Les égoutter dans une passoire en les pressant doucement : il faut retirer le maximum d'eau, sinon le gratin sera liquide.",
+   "Béchamel : faire fondre 60 g de beurre à feu moyen, ajouter 60 g de farine et fouetter 2 minutes. Verser 80 cl de lait froid d'un coup en fouettant sans arrêt, jusqu'à ébullition. Cuire 3 minutes à feu doux : la sauce doit napper la cuillère. Saler, poivrer, ajouter une pincée de muscade.",
+   "Préchauffer le four à 200 °C. Cuire les pommes de terre en robe des champs 20 minutes à l'eau salée.",
+   "Rouler chaque endive dans une tranche de jambon, les ranger serrées dans le plat. Napper de béchamel et parsemer de fromage.",
+   "Enfourner 25 minutes, jusqu'à ce que le dessus soit bien doré."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, dans le plat filmé ou en boîte hermétique, une fois refroidi.",
+  "reheat": "Gamelle : 2 endives au jambon avec la sauce et quelques pommes de terre. Couvercle entrouvert, micro-ondes 2 min 30 à 800 W.",
+  "servings": 6
+ },
+ {
+  "id": "tartiflette",
+  "name": "Tartiflette",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Savoie",
+  "difficulty": "Facile",
+  "prepMinutes": 25,
+  "cookMinutes": 50,
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "equipment": [
+   "Grand plat à gratin",
+   "Poêle"
+  ],
+  "ingredients": [
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.6,
+    "note": "à chair ferme"
+   },
+   {
+    "id": "reblochon",
+    "qty": 1.5,
+    "note": "un reblochon et demi (ou 2 petits)"
+   },
+   {
+    "id": "lardons",
+    "qty": 0.3
+   },
+   {
+    "id": "oignon",
+    "qty": 0.25
+   },
+   {
+    "id": "vin_blanc",
+    "qty": 0.1
+   },
+   {
+    "id": "creme",
+    "qty": 0.15
+   },
+   {
+    "id": "ail",
+    "qty": 0.1
+   }
+  ],
+  "steps": [
+   "Cuire les pommes de terre entières avec la peau 20 minutes dans l'eau salée (elles doivent rester un peu fermes). Les éplucher tièdes et les couper en rondelles de 1 cm.",
+   "Faire revenir les lardons 5 minutes à la poêle, ajouter les oignons émincés et cuire 8 minutes. Déglacer au vin blanc et laisser réduire 2 minutes.",
+   "Préchauffer le four à 210 °C. Frotter le plat avec la gousse d'ail coupée en deux.",
+   "Mélanger délicatement pommes de terre, lardons, oignons et crème dans le plat. Poivrer (pas de sel, le fromage et les lardons sont salés).",
+   "Couper le reblochon en deux dans l'épaisseur, puis en morceaux. Les poser croûte vers le haut sur les pommes de terre.",
+   "Enfourner 25 minutes, jusqu'à ce que le fromage soit fondu et doré."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, dans le plat filmé ou en boîte hermétique, une fois refroidi.",
+  "reheat": "Gamelle : découper une part nette à froid (elle se tient mieux), la mettre dans la boîte, couvercle entrouvert. Micro-ondes 2 min à 800 W, laisser reposer 1 minute, puis 30 secondes de plus si le centre est tiède.",
+  "servings": 6
+ },
+ {
+  "id": "gratin_chou_fleur_jambon",
+  "name": "Gratin de chou-fleur au jambon",
+  "category": "PLAT",
+  "protein": "PORC",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 45,
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Grande casserole",
+   "Plat à gratin",
+   "Fouet"
+  ],
+  "ingredients": [
+   {
+    "id": "chou_fleur",
+    "qty": 1.5,
+    "note": "un gros et un demi, en bouquets"
+   },
+   {
+    "id": "jambon",
+    "qty": 0.4,
+    "note": "en dés"
+   },
+   {
+    "id": "beurre",
+    "qty": 0.06
+   },
+   {
+    "id": "farine",
+    "qty": 0.06
+   },
+   {
+    "id": "lait",
+    "qty": 0.7
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.15
+   },
+   {
+    "id": "muscade",
+    "qty": 0.1
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 0.6,
+    "note": "en rondelles, pour plus de tenue"
+   }
+  ],
+  "steps": [
+   "Cuire les bouquets de chou-fleur et les pommes de terre 10 minutes dans l'eau bouillante salée. Bien égoutter.",
+   "Béchamel : faire fondre 60 g de beurre à feu moyen, ajouter 60 g de farine et fouetter 2 minutes. Verser 70 cl de lait froid d'un coup en fouettant sans arrêt, jusqu'à ébullition. Cuire 3 minutes à feu doux : la sauce doit napper la cuillère. Saler, poivrer, ajouter une pincée de muscade.",
+   "Préchauffer le four à 200 °C.",
+   "Mélanger dans le plat chou-fleur, pommes de terre et jambon. Napper de béchamel, parsemer de fromage.",
+   "Enfourner 30 minutes, jusqu'à ce que le dessus soit doré."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, dans le plat filmé ou en boîte hermétique, une fois refroidi.",
+  "reheat": "Gamelle : découper une part nette à froid (elle se tient mieux), la mettre dans la boîte, couvercle entrouvert. Micro-ondes 2 min à 800 W, laisser reposer 1 minute, puis 30 secondes de plus si le centre est tiède.",
+  "servings": 6
+ },
+ {
+  "id": "gratin_macaronis",
+  "name": "Gratin de macaronis au jambon",
+  "category": "PLAT",
+  "protein": "PORC",
+  "difficulty": "Facile",
+  "prepMinutes": 15,
+  "cookMinutes": 35,
+  "equipment": [
+   "Grande casserole",
+   "Plat à gratin"
+  ],
+  "ingredients": [
+   {
+    "id": "macaronis",
+    "qty": 0.6
+   },
+   {
+    "id": "jambon",
+    "qty": 0.4,
+    "note": "en lanières"
+   },
+   {
+    "id": "creme",
+    "qty": 0.3
+   },
+   {
+    "id": "lait",
+    "qty": 0.3
+   },
+   {
+    "id": "oeuf",
+    "qty": 2
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.2
+   },
+   {
+    "id": "muscade",
+    "qty": 0.1
+   },
+   {
+    "id": "beurre",
+    "qty": 0.01
+   }
+  ],
+  "steps": [
+   "Cuire les macaronis 2 minutes de moins que le temps indiqué sur le paquet, dans l'eau bouillante salée. Égoutter.",
+   "Préchauffer le four à 200 °C. Beurrer le plat.",
+   "Battre les œufs avec la crème, le lait, la moitié du fromage, une pincée de muscade, du sel et du poivre.",
+   "Mélanger pâtes et jambon dans le plat, verser l'appareil, parsemer du reste de fromage.",
+   "Enfourner 25 minutes : le dessus doit être doré et l'intérieur crémeux."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, dans le plat filmé ou en boîte hermétique, une fois refroidi.",
+  "reheat": "Gamelle : ajouter 2 cuillères à soupe de lait sur la part (les pâtes boivent la sauce). Couvercle entrouvert, micro-ondes 2 min 30.",
+  "servings": 6
+ },
+ {
+  "id": "quiche_lorraine",
+  "name": "Quiche lorraine et salade",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Lorraine",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 40,
+  "equipment": [
+   "2 moules à tarte de 26 cm (une quiche ne suffit pas pour 6 parts)",
+   "Saladier, fouet"
+  ],
+  "ingredients": [
+   {
+    "id": "pate_brisee",
+    "qty": 2
+   },
+   {
+    "id": "lardons",
+    "qty": 0.35
+   },
+   {
+    "id": "oeuf",
+    "qty": 6
+   },
+   {
+    "id": "creme",
+    "qty": 0.4
+   },
+   {
+    "id": "lait",
+    "qty": 0.3
+   },
+   {
+    "id": "muscade",
+    "qty": 0.1
+   },
+   {
+    "id": "laitue",
+    "qty": 1
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 200 °C. Foncer les deux moules avec les pâtes et piquer le fond à la fourchette.",
+   "Faire dorer les lardons à sec dans une poêle 5 minutes, les égoutter sur du papier absorbant.",
+   "Battre les œufs avec la crème et le lait, ajouter muscade et poivre (peu de sel à cause des lardons).",
+   "Répartir les lardons sur les fonds, verser l'appareil.",
+   "Enfourner 35 à 40 minutes : la quiche doit être dorée et ne plus trembler au centre."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, filmée.",
+  "reheat": "Gamelle : se mange froide ou tiède. Pour la réchauffer, 1 minute au micro-ondes à 600 W (plus, la pâte ramollit). Mettre la salade dans une boîte à part, vinaigrette dans un petit pot.",
+  "servings": 6
+ },
+ {
+  "id": "ravioles_poulet",
+  "name": "Gratin de ravioles du Dauphiné au poulet et champignons",
+  "category": "PLAT",
+  "protein": "VOLAILLE",
+  "region": "Royans",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 30,
+  "equipment": [
+   "Poêle",
+   "Grand plat à gratin"
+  ],
+  "ingredients": [
+   {
+    "id": "ravioles",
+    "qty": 0.72,
+    "note": "12 plaques"
+   },
+   {
+    "id": "dinde",
+    "qty": 0.6,
+    "note": "ou blancs de poulet, en lamelles"
+   },
+   {
+    "id": "champignon",
+    "qty": 0.3
+   },
+   {
+    "id": "creme",
+    "qty": 0.4
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.12
+   },
+   {
+    "id": "echalote",
+    "qty": 0.05
+   },
+   {
+    "id": "beurre",
+    "qty": 0.02
+   },
+   {
+    "id": "persil",
+    "qty": 0.5
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 200 °C.",
+   "Dorer la volaille dans le beurre 5 minutes à feu vif, ajouter échalote et champignons émincés, cuire 5 minutes. Saler, poivrer, ajouter le persil.",
+   "Ajouter 30 cl de crème, porter à frémissement 2 minutes.",
+   "Dans le plat, alterner plaques de ravioles (sans les cuire avant) et garniture, sur 3 couches. Finir par le reste de crème et le fromage.",
+   "Enfourner 20 minutes."
+  ],
+  "storage": "Jusqu'à 2 jours au réfrigérateur.",
+  "reheat": "Gamelle : découper une part nette à froid (elle se tient mieux), la mettre dans la boîte, couvercle entrouvert. Micro-ondes 2 min à 800 W, laisser reposer 1 minute, puis 30 secondes de plus si le centre est tiède.",
+  "servings": 6
+ },
+ {
+  "id": "tomates_farcies",
+  "name": "Tomates farcies et riz",
+  "category": "PLAT",
+  "protein": "PORC",
+  "difficulty": "Facile",
+  "prepMinutes": 30,
+  "cookMinutes": 60,
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "equipment": [
+   "Grand plat allant au four"
+  ],
+  "ingredients": [
+   {
+    "id": "tomate",
+    "qty": 2.0,
+    "note": "12 tomates moyennes et fermes"
+   },
+   {
+    "id": "chair_saucisse",
+    "qty": 0.6
+   },
+   {
+    "id": "boeuf_hache",
+    "qty": 0.3
+   },
+   {
+    "id": "oignon",
+    "qty": 0.1
+   },
+   {
+    "id": "ail",
+    "qty": 0.2
+   },
+   {
+    "id": "persil",
+    "qty": 1
+   },
+   {
+    "id": "oeuf",
+    "qty": 1
+   },
+   {
+    "id": "riz",
+    "qty": 0.3
+   },
+   {
+    "id": "huile_olive",
+    "qty": 0.03
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 180 °C. Couper le chapeau des tomates, les évider à la petite cuillère et garder la pulpe hachée. Saler l'intérieur et les retourner 10 minutes pour qu'elles rendent leur eau.",
+   "Mélanger les viandes, l'oignon, l'ail et le persil hachés, l'œuf, 1 cuillère à café de sel et du poivre.",
+   "Verser le riz cru au fond du plat avec la pulpe des tomates et 30 cl d'eau, saler.",
+   "Farcir les tomates en tassant, remettre les chapeaux et les poser sur le riz. Arroser d'un filet d'huile.",
+   "Enfourner 1 heure. Si le riz sèche, ajouter un peu d'eau à mi-cuisson."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur.",
+  "reheat": "Gamelle : 2 tomates et du riz, couvercle entrouvert. Micro-ondes 3 minutes à 800 W : le centre de la farce doit être brûlant.",
+  "servings": 6
+ },
+ {
+  "id": "courgettes_farcies",
+  "name": "Courgettes farcies",
+  "category": "PLAT",
+  "protein": "BOEUF",
+  "region": "Provence",
+  "difficulty": "Facile",
+  "prepMinutes": 30,
+  "cookMinutes": 45,
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "equipment": [
+   "Plat allant au four"
+  ],
+  "ingredients": [
+   {
+    "id": "courgette",
+    "qty": 2.0,
+    "note": "6 grosses courgettes"
+   },
+   {
+    "id": "boeuf_hache",
+    "qty": 0.5
+   },
+   {
+    "id": "chair_saucisse",
+    "qty": 0.4
+   },
+   {
+    "id": "oignon",
+    "qty": 0.1
+   },
+   {
+    "id": "ail",
+    "qty": 0.2
+   },
+   {
+    "id": "tomates_concassees",
+    "qty": 0.4
+   },
+   {
+    "id": "chapelure",
+    "qty": 0.03
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.08
+   },
+   {
+    "id": "riz",
+    "qty": 0.3
+   },
+   {
+    "id": "herbes_provence",
+    "qty": 1
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 190 °C. Couper les courgettes en deux dans la longueur, les évider en laissant 1 cm de chair. Hacher la chair retirée.",
+   "Faire revenir oignon et ail 3 minutes, ajouter la chair de courgette 5 minutes, puis les viandes 8 minutes. Saler, poivrer, ajouter les herbes.",
+   "Farcir les courgettes, les poser sur les tomates concassées dans le plat. Parsemer de chapelure et de fromage.",
+   "Enfourner 35 minutes. Cuire le riz pendant ce temps."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur.",
+  "reheat": "Gamelle : 2 demi-courgettes, riz et sauce tomate. Micro-ondes 3 minutes, couvercle entrouvert.",
+  "servings": 6
+ },
+ {
+  "id": "ratatouille_chipolatas",
+  "name": "Ratatouille et chipolatas",
+  "category": "PLAT",
+  "protein": "PORC",
+  "region": "Provence",
+  "difficulty": "Facile",
+  "prepMinutes": 30,
+  "cookMinutes": 60,
+  "months": [
+   7,
+   8,
+   9
+  ],
+  "equipment": [
+   "Cocotte de 5 L",
+   "Poêle"
+  ],
+  "ingredients": [
+   {
+    "id": "chipolata",
+    "qty": 1.0,
+    "note": "12 chipolatas"
+   },
+   {
+    "id": "courgette",
+    "qty": 0.8
+   },
+   {
+    "id": "aubergine",
+    "qty": 0.6
+   },
+   {
+    "id": "poivron",
+    "qty": 0.5
+   },
+   {
+    "id": "tomate",
+    "qty": 1.0
+   },
+   {
+    "id": "oignon",
+    "qty": 0.2
+   },
+   {
+    "id": "ail",
+    "qty": 0.3
+   },
+   {
+    "id": "huile_olive",
+    "qty": 0.08
+   },
+   {
+    "id": "herbes_provence",
+    "qty": 1
+   },
+   {
+    "id": "riz",
+    "qty": 0.4
+   }
+  ],
+  "steps": [
+   "Couper tous les légumes en dés de 2 cm.",
+   "Dans la cocotte, faire revenir oignons et poivrons 8 minutes dans 3 cuillères à soupe d'huile.",
+   "Dans la poêle, dorer aubergines puis courgettes séparément dans le reste d'huile, 6 minutes chacune, et les ajouter à la cocotte (cuites séparément, elles restent en morceaux).",
+   "Ajouter tomates, ail, herbes, 1 cuillère à café de sel. Couvrir et mijoter 40 minutes à feu doux.",
+   "Dorer les chipolatas à la poêle 12 minutes en les retournant. Cuire le riz."
+  ],
+  "storage": "Jusqu'à 4 jours au réfrigérateur : la ratatouille est encore meilleure le lendemain.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "servings": 6
+ },
+ {
+  "id": "boulettes_provencale",
+  "name": "Boulettes de bœuf à la provençale, pâtes",
+  "category": "PLAT",
+  "protein": "BOEUF",
+  "region": "Provence",
+  "difficulty": "Facile",
+  "prepMinutes": 25,
+  "cookMinutes": 40,
+  "equipment": [
+   "Sauteuse",
+   "Saladier"
+  ],
+  "ingredients": [
+   {
+    "id": "boeuf_hache",
+    "qty": 1.0
+   },
+   {
+    "id": "oeuf",
+    "qty": 1
+   },
+   {
+    "id": "chapelure",
+    "qty": 0.05
+   },
+   {
+    "id": "oignon",
+    "qty": 0.15
+   },
+   {
+    "id": "ail",
+    "qty": 0.3
+   },
+   {
+    "id": "persil",
+    "qty": 1
+   },
+   {
+    "id": "tomates_concassees",
+    "qty": 0.8
+   },
+   {
+    "id": "olives",
+    "qty": 0.1
+   },
+   {
+    "id": "herbes_provence",
+    "qty": 1
+   },
+   {
+    "id": "huile_olive",
+    "qty": 0.04
+   },
+   {
+    "id": "pates",
+    "qty": 0.5
+   }
+  ],
+  "steps": [
+   "Mélanger la viande, l'œuf, la chapelure, la moitié de l'ail et le persil hachés, 1 cuillère à café de sel et du poivre. Former 30 boulettes de la taille d'une noix, mains mouillées.",
+   "Dorer les boulettes dans la sauteuse avec l'huile, 6 minutes en les roulant. Réserver.",
+   "Faire revenir l'oignon et le reste de l'ail 3 minutes, ajouter tomates, herbes et olives. Cuire 10 minutes.",
+   "Remettre les boulettes et mijoter 20 minutes à couvert. Cuire les pâtes."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, en boîte hermétique, une fois refroidi (pas plus de 2 heures à température ambiante). Se congèle 3 mois.",
+  "reheat": "Gamelle : remplir la boîte aux deux tiers (viande + accompagnement), ajouter 1 cuillère à soupe d'eau, poser le couvercle sans le fermer. Micro-ondes 2 min 30 à pleine puissance, remuer, puis encore 1 min. Le plat est encore meilleur réchauffé.",
+  "servings": 6
+ },
+ {
+  "id": "parmentier_colin",
+  "name": "Parmentier de colin",
+  "category": "PLAT",
+  "protein": "POISSON",
+  "difficulty": "Facile",
+  "prepMinutes": 25,
+  "cookMinutes": 35,
+  "equipment": [
+   "Plat à gratin",
+   "Casserole",
+   "Presse-purée"
+  ],
+  "ingredients": [
+   {
+    "id": "colin",
+    "qty": 0.9
+   },
+   {
+    "id": "pomme_de_terre",
+    "qty": 1.6
+   },
+   {
+    "id": "poireau",
+    "qty": 0.4,
+    "note": "émincés finement"
+   },
+   {
+    "id": "lait",
+    "qty": 0.8
+   },
+   {
+    "id": "beurre",
+    "qty": 0.07
+   },
+   {
+    "id": "creme",
+    "qty": 0.1
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.1
+   },
+   {
+    "id": "citron",
+    "qty": 1
+   }
+  ],
+  "steps": [
+   "Cuire les pommes de terre 20 minutes à l'eau salée, les écraser avec 50 g de beurre et 30 cl de lait chaud.",
+   "Pocher le colin 8 minutes dans le reste de lait frémissant. L'égoutter et l'effeuiller à la fourchette en retirant les arêtes éventuelles.",
+   "Faire fondre les poireaux dans 20 g de beurre 10 minutes, ajouter la crème, le poisson et le jus de citron. Saler, poivrer.",
+   "Préchauffer le four à 200 °C. Étaler le poisson dans le plat, couvrir de purée et de fromage.",
+   "Enfourner 20 minutes, puis 3 minutes sous le gril."
+  ],
+  "storage": "Jusqu'à 2 jours au réfrigérateur (poisson).",
+  "reheat": "Gamelle : découper une part nette à froid (elle se tient mieux), la mettre dans la boîte, couvercle entrouvert. Micro-ondes 2 min à 800 W, laisser reposer 1 minute, puis 30 secondes de plus si le centre est tiède. Bien réchauffer à cœur.",
+  "servings": 6
+ },
+ {
+  "id": "colin_provencale",
+  "name": "Colin à la provençale et riz",
+  "category": "PLAT",
+  "protein": "POISSON",
+  "region": "Provence",
+  "difficulty": "Facile",
+  "prepMinutes": 15,
+  "cookMinutes": 30,
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "equipment": [
+   "Plat allant au four",
+   "Casserole"
+  ],
+  "ingredients": [
+   {
+    "id": "colin",
+    "qty": 1.0
+   },
+   {
+    "id": "tomate",
+    "qty": 0.8
+   },
+   {
+    "id": "courgette",
+    "qty": 0.5
+   },
+   {
+    "id": "oignon",
+    "qty": 0.1
+   },
+   {
+    "id": "ail",
+    "qty": 0.2
+   },
+   {
+    "id": "olives",
+    "qty": 0.08
+   },
+   {
+    "id": "huile_olive",
+    "qty": 0.05
+   },
+   {
+    "id": "herbes_provence",
+    "qty": 1
+   },
+   {
+    "id": "riz",
+    "qty": 0.45
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 200 °C.",
+   "Faire revenir oignon, ail et courgette en dés 5 minutes dans l'huile. Ajouter les tomates en dés, les olives et les herbes, cuire 10 minutes.",
+   "Verser dans le plat, poser le poisson dessus, saler, poivrer et arroser d'un filet d'huile.",
+   "Enfourner 15 minutes : la chair doit être blanche et se détacher en lamelles. Cuire le riz pendant ce temps."
+  ],
+  "storage": "Jusqu'à 2 jours au réfrigérateur (poisson).",
+  "reheat": "Gamelle : micro-ondes 2 minutes à 600 W, couvercle entrouvert, pour que le poisson reste moelleux.",
+  "servings": 6
+ },
+ {
+  "id": "gratin_courgettes_jambon",
+  "name": "Gratin de courgettes au jambon",
+  "category": "PLAT",
+  "protein": "PORC",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 40,
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "equipment": [
+   "Poêle",
+   "Plat à gratin"
+  ],
+  "ingredients": [
+   {
+    "id": "courgette",
+    "qty": 1.5
+   },
+   {
+    "id": "jambon",
+    "qty": 0.4
+   },
+   {
+    "id": "oeuf",
+    "qty": 4
+   },
+   {
+    "id": "creme",
+    "qty": 0.3
+   },
+   {
+    "id": "gruyere",
+    "qty": 0.15
+   },
+   {
+    "id": "ail",
+    "qty": 0.1
+   },
+   {
+    "id": "huile_olive",
+    "qty": 0.03
+   },
+   {
+    "id": "riz",
+    "qty": 0.3
+   }
+  ],
+  "steps": [
+   "Couper les courgettes en rondelles de 5 mm. Les faire revenir 10 minutes à feu vif avec l'huile et l'ail : elles doivent rendre leur eau. Égoutter.",
+   "Préchauffer le four à 190 °C. Cuire le riz.",
+   "Disposer courgettes et jambon en dés dans le plat. Battre œufs, crème, la moitié du fromage, sel et poivre, verser dessus. Parsemer du reste de fromage.",
+   "Enfourner 30 minutes."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur, dans le plat filmé ou en boîte hermétique, une fois refroidi.",
+  "reheat": "Gamelle : découper une part nette à froid (elle se tient mieux), la mettre dans la boîte, couvercle entrouvert. Micro-ondes 2 min à 800 W, laisser reposer 1 minute, puis 30 secondes de plus si le centre est tiède.",
+  "servings": 6
+ },
+ {
+  "id": "gateau_noix",
+  "name": "Gâteau aux noix de Grenoble",
+  "category": "DESSERT",
+  "region": "Dauphiné",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 35,
+  "equipment": [
+   "Moule à manqué de 24 cm",
+   "Mixeur"
+  ],
+  "ingredients": [
+   {
+    "id": "noix",
+    "qty": 0.15
+   },
+   {
+    "id": "oeuf",
+    "qty": 3
+   },
+   {
+    "id": "sucre",
+    "qty": 0.15
+   },
+   {
+    "id": "beurre",
+    "qty": 0.1,
+    "note": "fondu"
+   },
+   {
+    "id": "farine",
+    "qty": 0.08
+   },
+   {
+    "id": "levure",
+    "qty": 0.5
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 180 °C. Beurrer et fariner le moule.",
+   "Mixer grossièrement les noix (garder des morceaux).",
+   "Fouetter œufs et sucre 3 minutes jusqu'à ce que le mélange blanchisse. Ajouter le beurre fondu, puis la farine et la levure, puis les noix.",
+   "Verser dans le moule et cuire 35 minutes : une lame plantée au centre doit ressortir sèche."
+  ],
+  "storage": "Jusqu'à 5 jours à température ambiante, sous cloche.",
+  "reheat": "Se mange tel quel.",
+  "servings": 6
+ },
+ {
+  "id": "tarte_pommes",
+  "name": "Tarte aux pommes",
+  "category": "DESSERT",
+  "difficulty": "Facile",
+  "prepMinutes": 20,
+  "cookMinutes": 35,
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "equipment": [
+   "Moule à tarte de 28 cm"
+  ],
+  "ingredients": [
+   {
+    "id": "pate_brisee",
+    "qty": 1
+   },
+   {
+    "id": "pomme",
+    "qty": 1.0,
+    "note": "6 pommes"
+   },
+   {
+    "id": "sucre",
+    "qty": 0.06
+   },
+   {
+    "id": "beurre",
+    "qty": 0.03
+   },
+   {
+    "id": "sucre_vanille",
+    "qty": 1
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 200 °C. Foncer le moule et piquer la pâte.",
+   "Éplucher les pommes, les couper en quartiers puis en lamelles de 3 mm.",
+   "Les disposer en rosace serrée, saupoudrer de sucre et de sucre vanillé, parsemer de beurre en noisettes.",
+   "Cuire 35 minutes, jusqu'à ce que les bords des pommes soient caramélisés."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur.",
+  "reheat": "Se mange froide ou tiédie 20 secondes.",
+  "servings": 6
+ },
+ {
+  "id": "riz_au_lait",
+  "name": "Riz au lait",
+  "category": "DESSERT",
+  "difficulty": "Facile",
+  "prepMinutes": 5,
+  "cookMinutes": 45,
+  "equipment": [
+   "Casserole à fond épais"
+  ],
+  "ingredients": [
+   {
+    "id": "riz_rond",
+    "qty": 0.2
+   },
+   {
+    "id": "lait",
+    "qty": 1.3
+   },
+   {
+    "id": "sucre",
+    "qty": 0.1
+   },
+   {
+    "id": "sucre_vanille",
+    "qty": 2
+   }
+  ],
+  "steps": [
+   "Porter le lait à ébullition avec le sucre vanillé.",
+   "Verser le riz en pluie, baisser à feu très doux et cuire 40 minutes en remuant toutes les 5 minutes (il ne doit pas attacher).",
+   "Hors du feu, ajouter le sucre. Répartir dans 6 pots avec couvercle : pratique pour la gamelle."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur.",
+  "reheat": "Se mange froid.",
+  "servings": 6
+ },
+ {
+  "id": "clafoutis_cerises",
+  "name": "Clafoutis aux cerises",
+  "category": "DESSERT",
+  "region": "Limousin",
+  "difficulty": "Facile",
+  "prepMinutes": 15,
+  "cookMinutes": 40,
+  "months": [
+   6,
+   7
+  ],
+  "equipment": [
+   "Plat à gratin de 28 cm"
+  ],
+  "ingredients": [
+   {
+    "id": "cerise",
+    "qty": 0.6
+   },
+   {
+    "id": "oeuf",
+    "qty": 4
+   },
+   {
+    "id": "farine",
+    "qty": 0.1
+   },
+   {
+    "id": "sucre",
+    "qty": 0.12
+   },
+   {
+    "id": "lait",
+    "qty": 0.4
+   },
+   {
+    "id": "beurre",
+    "qty": 0.02
+   }
+  ],
+  "steps": [
+   "Préchauffer le four à 180 °C. Beurrer le plat et y répartir les cerises lavées et équeutées.",
+   "Fouetter œufs et sucre, ajouter la farine puis le lait petit à petit.",
+   "Verser sur les cerises et cuire 40 minutes."
+  ],
+  "storage": "Jusqu'à 3 jours au réfrigérateur.",
+  "reheat": "Se mange froid ou tiède.",
+  "servings": 6
+ }
 ]

@@ -40,21 +40,42 @@ enum class Category(val label: String) {
 }
 
 @Serializable
-data class RecipeIngredient(val id: String, val qty: Double)
+data class RecipeIngredient(
+    val id: String,
+    val qty: Double,
+    /** Précision de préparation : « en cubes de 4 cm », « 3 gousses écrasées »... */
+    val note: String? = null,
+)
+
+/** Viande ou poisson principal, pour varier le menu de la semaine. */
+@Serializable
+enum class Protein(val label: String) {
+    BOEUF("Bœuf"), PORC("Porc"), VOLAILLE("Volaille"), VEAU("Veau"),
+    AGNEAU("Agneau"), LAPIN("Lapin"), POISSON("Poisson"),
+}
 
 @Serializable
 data class Recipe(
     val id: String,
     val name: String,
     val category: Category,
+    val protein: Protein? = null,
     val region: String? = null,
+    val difficulty: String = "Facile",
     val prepMinutes: Int,
     val cookMinutes: Int,
-    val servings: Int = 4,
+    /** Toutes les recettes sont prévues pour 6 parts : le dîner et la gamelle du lendemain midi. */
+    val servings: Int = 6,
     /** Saison imposée (ex. moules). Sinon déduite des ingrédients de saison. */
     val months: List<Int>? = null,
     val ingredients: List<RecipeIngredient>,
+    val equipment: List<String> = emptyList(),
     val steps: List<String>,
+    /** Comment conserver les restes. */
+    val storage: String? = null,
+    /** Comment réchauffer la part pour la gamelle. */
+    val reheat: String? = null,
+    val tip: String? = null,
 ) {
     val totalMinutes: Int get() = prepMinutes + cookMinutes
 }

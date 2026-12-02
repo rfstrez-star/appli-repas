@@ -1,93 +1,1000 @@
 [
-  {"id": "poireau", "name": "Poireau", "unit": "KG", "refPrice": 2.5, "aisle": "LEGUMES", "months": [1, 2, 3, 4, 9, 10, 11, 12]},
-  {"id": "pomme_de_terre", "name": "Pomme de terre", "unit": "KG", "refPrice": 1.3, "aisle": "LEGUMES"},
-  {"id": "carotte", "name": "Carotte", "unit": "KG", "refPrice": 1.4, "aisle": "LEGUMES"},
-  {"id": "oignon", "name": "Oignon", "unit": "KG", "refPrice": 1.8, "aisle": "LEGUMES"},
-  {"id": "echalote", "name": "Échalote", "unit": "KG", "refPrice": 4.5, "aisle": "LEGUMES"},
-  {"id": "ail", "name": "Ail (tête)", "unit": "PIECE", "refPrice": 0.6, "aisle": "LEGUMES", "staple": true},
-  {"id": "chou_vert", "name": "Chou vert", "unit": "PIECE", "refPrice": 2.0, "aisle": "LEGUMES", "months": [1, 2, 3, 10, 11, 12]},
-  {"id": "chou_fleur", "name": "Chou-fleur", "unit": "PIECE", "refPrice": 2.5, "aisle": "LEGUMES", "months": [1, 2, 3, 4, 9, 10, 11, 12]},
-  {"id": "courge", "name": "Courge (potimarron, butternut)", "unit": "KG", "refPrice": 2.2, "aisle": "LEGUMES", "months": [1, 2, 9, 10, 11, 12]},
-  {"id": "endive", "name": "Endive", "unit": "KG", "refPrice": 3.0, "aisle": "LEGUMES", "months": [1, 2, 3, 4, 10, 11, 12]},
-  {"id": "celeri_rave", "name": "Céleri-rave", "unit": "PIECE", "refPrice": 2.2, "aisle": "LEGUMES", "months": [1, 2, 3, 9, 10, 11, 12]},
-  {"id": "navet", "name": "Navet", "unit": "KG", "refPrice": 2.5, "aisle": "LEGUMES", "months": [1, 2, 3, 10, 11, 12]},
-  {"id": "panais", "name": "Panais", "unit": "KG", "refPrice": 3.0, "aisle": "LEGUMES", "months": [1, 2, 3, 10, 11, 12]},
-  {"id": "epinard", "name": "Épinard", "unit": "KG", "refPrice": 4.5, "aisle": "LEGUMES", "months": [3, 4, 5, 9, 10, 11]},
-  {"id": "mache", "name": "Mâche", "unit": "KG", "refPrice": 9.0, "aisle": "LEGUMES", "months": [1, 2, 3, 10, 11, 12]},
-  {"id": "frisee", "name": "Salade frisée", "unit": "PIECE", "refPrice": 1.8, "aisle": "LEGUMES", "months": [1, 2, 3, 9, 10, 11, 12]},
-  {"id": "laitue", "name": "Laitue", "unit": "PIECE", "refPrice": 1.0, "aisle": "LEGUMES", "months": [4, 5, 6, 7, 8, 9, 10]},
-  {"id": "tomate", "name": "Tomate", "unit": "KG", "refPrice": 2.8, "aisle": "LEGUMES", "months": [6, 7, 8, 9]},
-  {"id": "courgette", "name": "Courgette", "unit": "KG", "refPrice": 2.3, "aisle": "LEGUMES", "months": [6, 7, 8, 9]},
-  {"id": "aubergine", "name": "Aubergine", "unit": "KG", "refPrice": 3.0, "aisle": "LEGUMES", "months": [7, 8, 9]},
-  {"id": "poivron", "name": "Poivron", "unit": "KG", "refPrice": 3.5, "aisle": "LEGUMES", "months": [7, 8, 9]},
-  {"id": "haricot_vert", "name": "Haricot vert", "unit": "KG", "refPrice": 4.5, "aisle": "LEGUMES", "months": [6, 7, 8, 9]},
-  {"id": "petits_pois", "name": "Petits pois", "unit": "KG", "refPrice": 4.0, "aisle": "LEGUMES", "months": [5, 6, 7]},
-  {"id": "asperge", "name": "Asperge", "unit": "KG", "refPrice": 7.0, "aisle": "LEGUMES", "months": [4, 5, 6]},
-  {"id": "radis", "name": "Radis (botte)", "unit": "PIECE", "refPrice": 1.3, "aisle": "LEGUMES", "months": [4, 5, 6, 7]},
-  {"id": "concombre", "name": "Concombre", "unit": "PIECE", "refPrice": 0.9, "aisle": "LEGUMES", "months": [5, 6, 7, 8, 9]},
-  {"id": "brocoli", "name": "Brocoli", "unit": "KG", "refPrice": 3.0, "aisle": "LEGUMES", "months": [6, 7, 8, 9, 10, 11]},
-  {"id": "champignon", "name": "Champignon de Paris", "unit": "KG", "refPrice": 4.5, "aisle": "LEGUMES"},
-  {"id": "persil", "name": "Persil (bouquet)", "unit": "PIECE", "refPrice": 0.9, "aisle": "LEGUMES"},
-  {"id": "basilic", "name": "Basilic (bouquet)", "unit": "PIECE", "refPrice": 1.2, "aisle": "LEGUMES", "months": [6, 7, 8, 9]},
-
-  {"id": "pomme", "name": "Pomme", "unit": "KG", "refPrice": 2.3, "aisle": "FRUITS", "months": [1, 2, 3, 4, 9, 10, 11, 12]},
-  {"id": "poire", "name": "Poire", "unit": "KG", "refPrice": 2.8, "aisle": "FRUITS", "months": [1, 8, 9, 10, 11, 12]},
-  {"id": "cerise", "name": "Cerise", "unit": "KG", "refPrice": 7.0, "aisle": "FRUITS", "months": [6, 7]},
-  {"id": "abricot", "name": "Abricot", "unit": "KG", "refPrice": 4.0, "aisle": "FRUITS", "months": [6, 7, 8]},
-  {"id": "fraise", "name": "Fraise", "unit": "KG", "refPrice": 7.0, "aisle": "FRUITS", "months": [5, 6, 7]},
-  {"id": "citron", "name": "Citron", "unit": "PIECE", "refPrice": 0.4, "aisle": "FRUITS"},
-  {"id": "noix", "name": "Cerneaux de noix", "unit": "KG", "refPrice": 18.0, "aisle": "FRUITS"},
-
-  {"id": "beurre", "name": "Beurre", "unit": "KG", "refPrice": 9.0, "aisle": "FRAIS"},
-  {"id": "creme", "name": "Crème fraîche", "unit": "L", "refPrice": 4.5, "aisle": "FRAIS"},
-  {"id": "lait", "name": "Lait", "unit": "L", "refPrice": 1.0, "aisle": "FRAIS"},
-  {"id": "oeuf", "name": "Œuf", "unit": "PIECE", "refPrice": 0.3, "aisle": "FRAIS"},
-  {"id": "gruyere", "name": "Emmental râpé", "unit": "KG", "refPrice": 9.0, "aisle": "FRAIS"},
-  {"id": "reblochon", "name": "Reblochon", "unit": "PIECE", "refPrice": 7.0, "aisle": "FRAIS"},
-  {"id": "saint_marcellin", "name": "Saint-Marcellin", "unit": "PIECE", "refPrice": 2.5, "aisle": "FRAIS"},
-  {"id": "chevre", "name": "Bûche de chèvre", "unit": "KG", "refPrice": 12.0, "aisle": "FRAIS"},
-  {"id": "jambon", "name": "Jambon blanc", "unit": "KG", "refPrice": 12.0, "aisle": "FRAIS"},
-  {"id": "lardons", "name": "Lardons", "unit": "KG", "refPrice": 9.0, "aisle": "FRAIS"},
-  {"id": "ravioles", "name": "Ravioles du Dauphiné", "unit": "KG", "refPrice": 12.5, "aisle": "FRAIS"},
-  {"id": "pate_brisee", "name": "Pâte brisée", "unit": "PIECE", "refPrice": 1.0, "aisle": "FRAIS"},
-  {"id": "pate_feuilletee", "name": "Pâte feuilletée", "unit": "PIECE", "refPrice": 1.0, "aisle": "FRAIS"},
-
-  {"id": "boeuf_hache", "name": "Bœuf haché", "unit": "KG", "refPrice": 11.0, "aisle": "BOUCHERIE"},
-  {"id": "boeuf_braiser", "name": "Bœuf à braiser", "unit": "KG", "refPrice": 13.0, "aisle": "BOUCHERIE"},
-  {"id": "poulet_entier", "name": "Poulet entier", "unit": "PIECE", "refPrice": 7.5, "aisle": "BOUCHERIE"},
-  {"id": "cuisse_poulet", "name": "Cuisses de poulet", "unit": "KG", "refPrice": 5.0, "aisle": "BOUCHERIE"},
-  {"id": "porc_saute", "name": "Sauté de porc", "unit": "KG", "refPrice": 8.0, "aisle": "BOUCHERIE"},
-  {"id": "dinde", "name": "Sauté de dinde", "unit": "KG", "refPrice": 10.0, "aisle": "BOUCHERIE"},
-  {"id": "saucisse_fumee", "name": "Saucisses fumées", "unit": "KG", "refPrice": 9.0, "aisle": "BOUCHERIE"},
-  {"id": "saucisse_toulouse", "name": "Saucisses de Toulouse", "unit": "KG", "refPrice": 8.0, "aisle": "BOUCHERIE"},
-  {"id": "chair_saucisse", "name": "Chair à saucisse", "unit": "KG", "refPrice": 8.0, "aisle": "BOUCHERIE"},
-  {"id": "colin", "name": "Filets de colin (surgelés)", "unit": "KG", "refPrice": 11.0, "aisle": "POISSONNERIE"},
-  {"id": "moules", "name": "Moules de bouchot", "unit": "KG", "refPrice": 5.0, "aisle": "POISSONNERIE"},
-
-  {"id": "farine", "name": "Farine", "unit": "KG", "refPrice": 0.9, "aisle": "EPICERIE"},
-  {"id": "farine_sarrasin", "name": "Farine de sarrasin", "unit": "KG", "refPrice": 3.0, "aisle": "EPICERIE"},
-  {"id": "sucre", "name": "Sucre", "unit": "KG", "refPrice": 1.2, "aisle": "EPICERIE"},
-  {"id": "riz", "name": "Riz", "unit": "KG", "refPrice": 1.8, "aisle": "EPICERIE"},
-  {"id": "riz_rond", "name": "Riz rond (dessert)", "unit": "KG", "refPrice": 2.0, "aisle": "EPICERIE"},
-  {"id": "pates", "name": "Coquillettes", "unit": "KG", "refPrice": 1.5, "aisle": "EPICERIE"},
-  {"id": "lentilles", "name": "Lentilles vertes", "unit": "KG", "refPrice": 2.8, "aisle": "EPICERIE"},
-  {"id": "thon", "name": "Thon en boîte", "unit": "KG", "refPrice": 12.0, "aisle": "EPICERIE"},
-  {"id": "olives", "name": "Olives noires", "unit": "KG", "refPrice": 8.0, "aisle": "EPICERIE"},
-  {"id": "cornichons", "name": "Cornichons", "unit": "KG", "refPrice": 5.0, "aisle": "EPICERIE"},
-  {"id": "pain", "name": "Baguette", "unit": "PIECE", "refPrice": 1.0, "aisle": "EPICERIE"},
-  {"id": "pain_de_mie", "name": "Pain de mie", "unit": "KG", "refPrice": 3.5, "aisle": "EPICERIE"},
-  {"id": "vin_rouge", "name": "Vin rouge (cuisine)", "unit": "L", "refPrice": 4.0, "aisle": "EPICERIE"},
-  {"id": "vin_blanc", "name": "Vin blanc (cuisine)", "unit": "L", "refPrice": 4.0, "aisle": "EPICERIE"},
-  {"id": "chocolat", "name": "Chocolat noir", "unit": "KG", "refPrice": 10.0, "aisle": "EPICERIE"},
-  {"id": "levure", "name": "Levure chimique (sachet)", "unit": "PIECE", "refPrice": 0.2, "aisle": "EPICERIE"},
-  {"id": "sucre_vanille", "name": "Sucre vanillé (sachet)", "unit": "PIECE", "refPrice": 0.15, "aisle": "EPICERIE"},
-  {"id": "concentre_tomate", "name": "Concentré de tomate", "unit": "KG", "refPrice": 4.0, "aisle": "EPICERIE"},
-  {"id": "huile", "name": "Huile de tournesol", "unit": "L", "refPrice": 2.5, "aisle": "EPICERIE", "staple": true},
-  {"id": "huile_olive", "name": "Huile d'olive", "unit": "L", "refPrice": 9.0, "aisle": "EPICERIE", "staple": true},
-  {"id": "vinaigre", "name": "Vinaigre de vin", "unit": "L", "refPrice": 1.5, "aisle": "EPICERIE", "staple": true},
-  {"id": "moutarde", "name": "Moutarde", "unit": "KG", "refPrice": 4.0, "aisle": "EPICERIE", "staple": true},
-  {"id": "bouillon", "name": "Bouillon (cube)", "unit": "PIECE", "refPrice": 0.15, "aisle": "EPICERIE", "staple": true},
-  {"id": "bouquet_garni", "name": "Bouquet garni", "unit": "PIECE", "refPrice": 0.8, "aisle": "EPICERIE", "staple": true},
-  {"id": "muscade", "name": "Noix de muscade", "unit": "PIECE", "refPrice": 0.1, "aisle": "EPICERIE", "staple": true},
-  {"id": "herbes_provence", "name": "Herbes de Provence", "unit": "PIECE", "refPrice": 0.1, "aisle": "EPICERIE", "staple": true}
+ {
+  "id": "poireau",
+  "name": "Poireau",
+  "unit": "KG",
+  "refPrice": 2.5,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "pomme_de_terre",
+  "name": "Pomme de terre",
+  "unit": "KG",
+  "refPrice": 1.3,
+  "aisle": "LEGUMES"
+ },
+ {
+  "id": "carotte",
+  "name": "Carotte",
+  "unit": "KG",
+  "refPrice": 1.4,
+  "aisle": "LEGUMES"
+ },
+ {
+  "id": "oignon",
+  "name": "Oignon",
+  "unit": "KG",
+  "refPrice": 1.8,
+  "aisle": "LEGUMES"
+ },
+ {
+  "id": "echalote",
+  "name": "Échalote",
+  "unit": "KG",
+  "refPrice": 4.5,
+  "aisle": "LEGUMES"
+ },
+ {
+  "id": "ail",
+  "name": "Ail (tête)",
+  "unit": "PIECE",
+  "refPrice": 0.6,
+  "aisle": "LEGUMES",
+  "staple": true
+ },
+ {
+  "id": "chou_vert",
+  "name": "Chou vert",
+  "unit": "PIECE",
+  "refPrice": 2.0,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "chou_fleur",
+  "name": "Chou-fleur",
+  "unit": "PIECE",
+  "refPrice": 2.5,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "courge",
+  "name": "Courge (potimarron, butternut)",
+  "unit": "KG",
+  "refPrice": 2.2,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "endive",
+  "name": "Endive",
+  "unit": "KG",
+  "refPrice": 3.0,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "celeri_rave",
+  "name": "Céleri-rave",
+  "unit": "PIECE",
+  "refPrice": 2.2,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "navet",
+  "name": "Navet",
+  "unit": "KG",
+  "refPrice": 2.5,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "panais",
+  "name": "Panais",
+  "unit": "KG",
+  "refPrice": 3.0,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "epinard",
+  "name": "Épinard",
+  "unit": "KG",
+  "refPrice": 4.5,
+  "aisle": "LEGUMES",
+  "months": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "id": "mache",
+  "name": "Mâche",
+  "unit": "KG",
+  "refPrice": 9.0,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "frisee",
+  "name": "Salade frisée",
+  "unit": "PIECE",
+  "refPrice": 1.8,
+  "aisle": "LEGUMES",
+  "months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "laitue",
+  "name": "Laitue",
+  "unit": "PIECE",
+  "refPrice": 1.0,
+  "aisle": "LEGUMES",
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "id": "tomate",
+  "name": "Tomate",
+  "unit": "KG",
+  "refPrice": 2.8,
+  "aisle": "LEGUMES",
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "courgette",
+  "name": "Courgette",
+  "unit": "KG",
+  "refPrice": 2.3,
+  "aisle": "LEGUMES",
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "aubergine",
+  "name": "Aubergine",
+  "unit": "KG",
+  "refPrice": 3.0,
+  "aisle": "LEGUMES",
+  "months": [
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "poivron",
+  "name": "Poivron",
+  "unit": "KG",
+  "refPrice": 3.5,
+  "aisle": "LEGUMES",
+  "months": [
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "haricot_vert",
+  "name": "Haricot vert",
+  "unit": "KG",
+  "refPrice": 4.5,
+  "aisle": "LEGUMES",
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "petits_pois",
+  "name": "Petits pois",
+  "unit": "KG",
+  "refPrice": 4.0,
+  "aisle": "LEGUMES",
+  "months": [
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "id": "asperge",
+  "name": "Asperge",
+  "unit": "KG",
+  "refPrice": 7.0,
+  "aisle": "LEGUMES",
+  "months": [
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "radis",
+  "name": "Radis (botte)",
+  "unit": "PIECE",
+  "refPrice": 1.3,
+  "aisle": "LEGUMES",
+  "months": [
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "id": "concombre",
+  "name": "Concombre",
+  "unit": "PIECE",
+  "refPrice": 0.9,
+  "aisle": "LEGUMES",
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "brocoli",
+  "name": "Brocoli",
+  "unit": "KG",
+  "refPrice": 3.0,
+  "aisle": "LEGUMES",
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "id": "champignon",
+  "name": "Champignon de Paris",
+  "unit": "KG",
+  "refPrice": 4.5,
+  "aisle": "LEGUMES"
+ },
+ {
+  "id": "persil",
+  "name": "Persil (bouquet)",
+  "unit": "PIECE",
+  "refPrice": 0.9,
+  "aisle": "LEGUMES"
+ },
+ {
+  "id": "basilic",
+  "name": "Basilic (bouquet)",
+  "unit": "PIECE",
+  "refPrice": 1.2,
+  "aisle": "LEGUMES",
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "pomme",
+  "name": "Pomme",
+  "unit": "KG",
+  "refPrice": 2.3,
+  "aisle": "FRUITS",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "poire",
+  "name": "Poire",
+  "unit": "KG",
+  "refPrice": 2.8,
+  "aisle": "FRUITS",
+  "months": [
+   1,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "cerise",
+  "name": "Cerise",
+  "unit": "KG",
+  "refPrice": 7.0,
+  "aisle": "FRUITS",
+  "months": [
+   6,
+   7
+  ]
+ },
+ {
+  "id": "abricot",
+  "name": "Abricot",
+  "unit": "KG",
+  "refPrice": 4.0,
+  "aisle": "FRUITS",
+  "months": [
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "id": "fraise",
+  "name": "Fraise",
+  "unit": "KG",
+  "refPrice": 7.0,
+  "aisle": "FRUITS",
+  "months": [
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "id": "citron",
+  "name": "Citron",
+  "unit": "PIECE",
+  "refPrice": 0.4,
+  "aisle": "FRUITS"
+ },
+ {
+  "id": "noix",
+  "name": "Cerneaux de noix",
+  "unit": "KG",
+  "refPrice": 18.0,
+  "aisle": "FRUITS"
+ },
+ {
+  "id": "beurre",
+  "name": "Beurre",
+  "unit": "KG",
+  "refPrice": 9.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "creme",
+  "name": "Crème fraîche",
+  "unit": "L",
+  "refPrice": 4.5,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "lait",
+  "name": "Lait",
+  "unit": "L",
+  "refPrice": 1.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "oeuf",
+  "name": "Œuf",
+  "unit": "PIECE",
+  "refPrice": 0.3,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "gruyere",
+  "name": "Emmental râpé",
+  "unit": "KG",
+  "refPrice": 9.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "reblochon",
+  "name": "Reblochon",
+  "unit": "PIECE",
+  "refPrice": 7.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "saint_marcellin",
+  "name": "Saint-Marcellin",
+  "unit": "PIECE",
+  "refPrice": 2.5,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "chevre",
+  "name": "Bûche de chèvre",
+  "unit": "KG",
+  "refPrice": 12.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "jambon",
+  "name": "Jambon blanc",
+  "unit": "KG",
+  "refPrice": 12.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "lardons",
+  "name": "Lardons",
+  "unit": "KG",
+  "refPrice": 9.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "ravioles",
+  "name": "Ravioles du Dauphiné",
+  "unit": "KG",
+  "refPrice": 12.5,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "pate_brisee",
+  "name": "Pâte brisée",
+  "unit": "PIECE",
+  "refPrice": 1.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "pate_feuilletee",
+  "name": "Pâte feuilletée",
+  "unit": "PIECE",
+  "refPrice": 1.0,
+  "aisle": "FRAIS"
+ },
+ {
+  "id": "boeuf_hache",
+  "name": "Bœuf haché",
+  "unit": "KG",
+  "refPrice": 11.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "boeuf_braiser",
+  "name": "Bœuf à braiser",
+  "unit": "KG",
+  "refPrice": 13.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "poulet_entier",
+  "name": "Poulet entier",
+  "unit": "PIECE",
+  "refPrice": 7.5,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "cuisse_poulet",
+  "name": "Cuisses de poulet",
+  "unit": "KG",
+  "refPrice": 5.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "porc_saute",
+  "name": "Sauté de porc",
+  "unit": "KG",
+  "refPrice": 8.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "dinde",
+  "name": "Sauté de dinde",
+  "unit": "KG",
+  "refPrice": 10.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "saucisse_fumee",
+  "name": "Saucisses fumées",
+  "unit": "KG",
+  "refPrice": 9.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "saucisse_toulouse",
+  "name": "Saucisses de Toulouse",
+  "unit": "KG",
+  "refPrice": 8.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "chair_saucisse",
+  "name": "Chair à saucisse",
+  "unit": "KG",
+  "refPrice": 8.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "colin",
+  "name": "Filets de colin (surgelés)",
+  "unit": "KG",
+  "refPrice": 11.0,
+  "aisle": "POISSONNERIE"
+ },
+ {
+  "id": "moules",
+  "name": "Moules de bouchot",
+  "unit": "KG",
+  "refPrice": 5.0,
+  "aisle": "POISSONNERIE"
+ },
+ {
+  "id": "farine",
+  "name": "Farine",
+  "unit": "KG",
+  "refPrice": 0.9,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "farine_sarrasin",
+  "name": "Farine de sarrasin",
+  "unit": "KG",
+  "refPrice": 3.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "sucre",
+  "name": "Sucre",
+  "unit": "KG",
+  "refPrice": 1.2,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "riz",
+  "name": "Riz",
+  "unit": "KG",
+  "refPrice": 1.8,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "riz_rond",
+  "name": "Riz rond (dessert)",
+  "unit": "KG",
+  "refPrice": 2.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "pates",
+  "name": "Coquillettes",
+  "unit": "KG",
+  "refPrice": 1.5,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "lentilles",
+  "name": "Lentilles vertes",
+  "unit": "KG",
+  "refPrice": 2.8,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "thon",
+  "name": "Thon en boîte",
+  "unit": "KG",
+  "refPrice": 12.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "olives",
+  "name": "Olives noires",
+  "unit": "KG",
+  "refPrice": 8.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "cornichons",
+  "name": "Cornichons",
+  "unit": "KG",
+  "refPrice": 5.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "pain",
+  "name": "Baguette",
+  "unit": "PIECE",
+  "refPrice": 1.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "pain_de_mie",
+  "name": "Pain de mie",
+  "unit": "KG",
+  "refPrice": 3.5,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "vin_rouge",
+  "name": "Vin rouge (cuisine)",
+  "unit": "L",
+  "refPrice": 4.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "vin_blanc",
+  "name": "Vin blanc (cuisine)",
+  "unit": "L",
+  "refPrice": 4.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "chocolat",
+  "name": "Chocolat noir",
+  "unit": "KG",
+  "refPrice": 10.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "levure",
+  "name": "Levure chimique (sachet)",
+  "unit": "PIECE",
+  "refPrice": 0.2,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "sucre_vanille",
+  "name": "Sucre vanillé (sachet)",
+  "unit": "PIECE",
+  "refPrice": 0.15,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "concentre_tomate",
+  "name": "Concentré de tomate",
+  "unit": "KG",
+  "refPrice": 4.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "huile",
+  "name": "Huile de tournesol",
+  "unit": "L",
+  "refPrice": 2.5,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "huile_olive",
+  "name": "Huile d'olive",
+  "unit": "L",
+  "refPrice": 9.0,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "vinaigre",
+  "name": "Vinaigre de vin",
+  "unit": "L",
+  "refPrice": 1.5,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "moutarde",
+  "name": "Moutarde",
+  "unit": "KG",
+  "refPrice": 4.0,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "bouillon",
+  "name": "Bouillon (cube)",
+  "unit": "PIECE",
+  "refPrice": 0.15,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "bouquet_garni",
+  "name": "Bouquet garni",
+  "unit": "PIECE",
+  "refPrice": 0.8,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "muscade",
+  "name": "Noix de muscade",
+  "unit": "PIECE",
+  "refPrice": 0.1,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "herbes_provence",
+  "name": "Herbes de Provence",
+  "unit": "PIECE",
+  "refPrice": 0.1,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "paleron",
+  "name": "Bœuf à braiser (paleron, macreuse)",
+  "unit": "KG",
+  "refPrice": 13.5,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "poitrine_demi_sel",
+  "name": "Poitrine de porc demi-sel",
+  "unit": "KG",
+  "refPrice": 9.5,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "palette_fumee",
+  "name": "Palette de porc fumée",
+  "unit": "KG",
+  "refPrice": 9.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "echine_porc",
+  "name": "Échine de porc (rôti)",
+  "unit": "KG",
+  "refPrice": 8.5,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "epaule_agneau",
+  "name": "Épaule d'agneau en morceaux",
+  "unit": "KG",
+  "refPrice": 14.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "lapin",
+  "name": "Lapin découpé",
+  "unit": "KG",
+  "refPrice": 11.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "paupiette_veau",
+  "name": "Paupiettes de veau",
+  "unit": "KG",
+  "refPrice": 12.5,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "chipolata",
+  "name": "Chipolatas",
+  "unit": "KG",
+  "refPrice": 9.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "diots",
+  "name": "Diots de Savoie",
+  "unit": "KG",
+  "refPrice": 12.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "haut_cuisse_poulet",
+  "name": "Hauts de cuisse de poulet",
+  "unit": "KG",
+  "refPrice": 7.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "os_moelle",
+  "name": "Os à moelle",
+  "unit": "KG",
+  "refPrice": 4.0,
+  "aisle": "BOUCHERIE"
+ },
+ {
+  "id": "biere_brune",
+  "name": "Bière brune",
+  "unit": "L",
+  "refPrice": 3.5,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "cidre",
+  "name": "Cidre brut",
+  "unit": "L",
+  "refPrice": 3.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "pain_epices",
+  "name": "Pain d'épices",
+  "unit": "KG",
+  "refPrice": 6.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "haricots_blancs",
+  "name": "Haricots blancs secs (lingots)",
+  "unit": "KG",
+  "refPrice": 4.5,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "polenta",
+  "name": "Polenta",
+  "unit": "KG",
+  "refPrice": 3.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "tomates_concassees",
+  "name": "Tomates concassées (boîte)",
+  "unit": "KG",
+  "refPrice": 2.2,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "macaronis",
+  "name": "Macaronis",
+  "unit": "KG",
+  "refPrice": 1.6,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "cassonade",
+  "name": "Cassonade",
+  "unit": "KG",
+  "refPrice": 3.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "graisse_canard",
+  "name": "Graisse de canard",
+  "unit": "KG",
+  "refPrice": 9.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "chapelure",
+  "name": "Chapelure",
+  "unit": "KG",
+  "refPrice": 4.0,
+  "aisle": "EPICERIE"
+ },
+ {
+  "id": "thym_laurier",
+  "name": "Thym et laurier",
+  "unit": "PIECE",
+  "refPrice": 0.1,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "clou_girofle",
+  "name": "Clous de girofle",
+  "unit": "PIECE",
+  "refPrice": 0.1,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "paprika",
+  "name": "Paprika",
+  "unit": "PIECE",
+  "refPrice": 0.1,
+  "aisle": "EPICERIE",
+  "staple": true
+ },
+ {
+  "id": "piment_espelette",
+  "name": "Piment d'Espelette",
+  "unit": "PIECE",
+  "refPrice": 0.1,
+  "aisle": "EPICERIE",
+  "staple": true
+ }
 ]

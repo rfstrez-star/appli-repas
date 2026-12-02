@@ -1,6 +1,7 @@
 package fr.appli.repas.ui
 
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -70,6 +71,13 @@ private fun Line(line: ShoppingLine, checked: Boolean, onToggle: (String) -> Uni
         if (line.ingredient.unit != fr.appli.repas.core.Measure.PIECE || line.quantity >= 1.0 || !line.ingredient.staple) {
             Text(line.displayQuantity, Modifier.padding(horizontal = 8.dp), textDecoration = deco)
         }
-        if (showPrice) Text(euros(line.estimatedCost), color = MaterialTheme.colorScheme.onSurfaceVariant, textDecoration = deco)
+        if (showPrice) {
+            Column(horizontalAlignment = Alignment.End) {
+                Text(euros(line.estimatedCost), color = MaterialTheme.colorScheme.onSurfaceVariant, textDecoration = deco)
+                if (line.quote.promo) {
+                    Text("Promo ${line.quote.store ?: ""}".trim(), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.secondary)
+                }
+            }
+        }
     }
 }

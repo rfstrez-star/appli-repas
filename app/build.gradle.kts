@@ -17,7 +17,7 @@ android {
         // pour que le téléphone accepte la mise à jour.
         val build = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
         versionCode = build
-        versionName = "0.1.$build"
+        versionName = "0.2.$build"
     }
 
     buildTypes {
@@ -44,5 +44,8 @@ dependencies {
     implementation(libs.activity.compose)
     implementation(libs.navigation.compose)
     implementation(libs.lifecycle.viewmodel.compose)
+    implementation(libs.work.runtime)
+    implementation(libs.mlkit.text)
+    implementation(libs.coroutines.play.services)
     debugImplementation(libs.compose.ui.tooling)
 }

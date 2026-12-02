@@ -4,19 +4,22 @@ Application Android pour composer des menus français, de saison et économiques
 partagée entre les membres d'un foyer, avec suivi des promotions des magasins
 autour de Têche (Vinay, Saint-Marcellin, Chatte).
 
-## Ce que fait la version 0.1 (étape 1)
+## Ce que fait la version 0.2
 
-- **Menu de la semaine** : 7 plats de saison, choisis parmi les moins chers, avec
-  le coût estimé par personne. Un plat peut être changé d'un geste.
-- **Recettes** : 46 recettes françaises (dont des spécialités du Dauphiné :
-  gratin dauphinois, ravioles, Saint-Marcellin, gâteau aux noix), filtrables par
-  saison et par type, quantités adaptées au nombre de personnes.
-- **Saison** : calendrier des fruits et légumes mois par mois (d'après le
-  calendrier de l'ADEME).
-- **Courses** : liste générée depuis le menu, rangée par rayon, à cocher.
-
-Les prix sont pour l'instant des prix de référence moyens. Les prix et
-promotions réels des magasins arrivent à l'étape 3.
+- **Menu de la semaine** : un plat par soir, de saison et économique. Chaque
+  plat fait **6 parts** : le dîner et la gamelle du lendemain midi. Les viandes
+  varient (au plus 2 fois la même dans la semaine, jamais deux soirs de suite).
+- **Recettes** : 34 plats de viande ou de poisson qui se réchauffent bien
+  (mijotés, gratins, plats en sauce) et 4 desserts. Chaque recette donne les
+  ustensiles, les quantités précises avec la découpe, des étapes détaillées
+  (temps, températures, repères de cuisson), la conservation et le réchauffage
+  de la gamelle.
+- **Promos** : saisie d'une promo vue en rayon, lecture d'une photo de
+  prospectus sur le téléphone (ML Kit, sans envoi sur internet), liens vers les
+  prospectus des magasins, et alerte quotidienne pour les nouvelles promos utiles
+  et celles qui se terminent. Les promos font baisser le coût du menu et sont
+  signalées dans la liste de courses.
+- **Courses** et **Saison** : comme en 0.1.
 
 ## Feuille de route
 
